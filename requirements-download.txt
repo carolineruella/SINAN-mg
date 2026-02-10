@@ -1,0 +1,6 @@
+# Dependencias do app de download (baixar_dados.py)
+# Instalar no WSL: pip install -r requirements-download.txt
+streamlit>=1.28.0
+pandas>=2.0.0
+pysus>=0.13.0
+pyarrow>=14.0.0
