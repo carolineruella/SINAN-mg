@@ -1,0 +1,1755 @@
+COD,DESCRICAO
+A00,Colera
+A01,Febres tifoide e paratifoide
+A02,Outras infeccoes por Salmonella
+A03,Shiguelose
+A04,Outras infeccoes intestinais bacterianas
+A05,Outras intoxicacoes alimentares bacterianas
+A06,Amebiase
+A07,Outras doencas intestinais por protozoarios
+A08,Infeccoes intestinais virais outras e as nao especificadas
+A09,Diarreia e gastroenterite de origem infecciosa presumivel
+A15,Tuberculose respiratoria com confirmacao bacteriologica e histologica
+A16,Tuberculose das vias respiratorias sem confirmacao bacteriologica ou histologica
+A17,Tuberculose do sistema nervoso
+A18,Tuberculose de outros orgaos
+A19,Tuberculose miliar
+A20,Peste
+A21,Tularemia
+A22,Carbunculo
+A23,Brucelose
+A24,Mormo e melioidose
+A25,Febres transmitidas por mordedura de rato
+A26,Erisipeloide
+A27,Leptospirose
+A28,Outras doencas bacterianas zoonoticas nao classificadas em outra parte
+A30,Hanseniase
+A31,Infeccoes devidas a outras micobacterias
+A32,Listeriose
+A33,Tetano do recem-nascido
+A34,Tetano obstetrico
+A35,Outros tipos de tetano
+A36,Difteria
+A37,Coqueluche
+A38,Escarlatina
+A39,Infeccao meningococica
+A40,Septicemia estreptococica
+A41,Outras septicemias
+A42,Actinomicose
+A43,Nocardiose
+A44,Bartonelose
+A46,Erisipela
+A48,Outras doencas bacterianas nao classificadas em outra parte
+A49,Infeccao bacteriana de localizacao nao especificada
+A50,Sifilis congenita
+A51,Sifilis precoce
+A52,Sifilis tardia
+A53,Outras formas e as nao especificadas da sifilis
+A54,Infeccao gonococica
+A55,Linfogranuloma por Clamidias
+A56,Outras infeccoes causadas por Clamidias transmitidas por via sexual
+A60,Infeccao anogenital pelo virus do herpes
+A63,Outras doencas de transmissao predominantemente sexual nao classificadas em outra parte
+A65,Sifilis nao-venerea
+A66,Bouba
+A68,Febres recorrentes
+A69,Outras infeccoes por espiroquetas
+A70,Infeccao causada por Chlamydia psittaci
+A71,Tracoma
+A74,Outras doencas causadas por Clamidias
+A75,Tifo exantematico
+A77,Febre maculosa
+A78,Febre Q
+A79,Outras rickettsioses
+A80,Poliomielite aguda
+A81,Infeccoes por virus atipicos do sistema nervoso central
+A82,Raiva
+A83,Encefalite por virus transmitidos por mosquitos
+A84,Encefalite por virus transmitidos por carrapatos
+A85,Outras encefalites virais nao classificadas em outra parte
+A86,Encefalite viral nao especificada
+A87,Meningite viral
+A90,Dengue
+A91,Febre hemorragica devida ao virus do dengue
+A92,Outras febres virais transmitidas por mosquitos
+A93,Outras febres por virus transmitidas por artropodes
+A95,Febre amarela
+A96,Febre hemorragica por arenavirus
+A98,Outras febres hemorragicas por virus nao classificadas em outra parte
+A99,Febre hemorragica viral nao especificada
+B00,Infeccoes pelo virus do herpes
+B01,Varicela
+B02,Herpes zoster
+B03,Variola
+B04,Varicela dos macacos
+B05,Sarampo
+B06,Rubeola
+B07,Verrugas de origem viral
+B08,Outras infeccoes virais caracterizadas por lesoes da pele e das membranas mucosas
+B09,Infeccao viral nao especificada caracterizada por lesoes da pele e membranas mucosas
+B15,Hepatite aguda A
+B16,Hepatite aguda B
+B17,Outras hepatites virais agudas
+B18,Hepatite viral cronica
+B19,Hepatite viral nao especificada
+B20,Doenca pelo virus da imunodeficiencia humana resultando em doencas infecciosas
+B24,Doenca pelo virus da imunodeficiencia humana nao especificada
+B25,Doenca por citomegalovirus
+B26,Caxumba
+B27,Mononucleose infecciosa
+B30,Conjuntivite viral
+B33,Outras doencas por virus nao classificadas em outra parte
+B34,Doenca por virus de localizacao nao especificada
+B35,Dermatofitose
+B36,Outras micoses superficiais
+B37,Candidiase
+B38,Coccidioidomicose
+B39,Histoplasmose
+B40,Blastomicose
+B44,Aspergilose
+B45,Criptococose
+B46,Zigomicose
+B47,Micetoma
+B48,Outras micoses nao classificadas em outra parte
+B49,Micose nao especificada
+B50,Malaria por Plasmodium falciparum
+B51,Malaria por Plasmodium vivax
+B54,Malaria nao especificada
+B55,Leishmaniose
+B56,Tripanossomiase africana
+B57,Doenca de Chagas
+B58,Toxoplasmose
+B65,Esquistossomose
+B66,Outras infestacoes por trematodeos
+B67,Equinococose
+B68,Teniase
+B69,Cisticercose
+B71,Outras infestacoes por cestodeos
+B73,Oncocercose
+B74,Filariose
+B75,Triquinose
+B76,Ancilostomiase
+B77,Ascaridiase
+B78,Estrongiloidiase
+B79,Tricuriase
+B80,Oxiuriase
+B81,Outras helmintiases intestinais nao classificadas em outra parte
+B82,Parasitose intestinal nao especificada
+B83,Outras helmintiases
+B85,Pediculose e ftirase
+B86,Escabiose
+B87,Miiase
+B88,Outras infestacoes
+B89,Doenca parasitaria nao especificada
+B90,Sequelas de tuberculose
+B91,Sequelas de poliomielite
+B92,Sequelas de hanseniase
+B94,Sequelas de outras doencas infecciosas e parasitarias
+B99,Outras doencas infecciosas
+C00,Neoplasia maligna do labio
+C01,Neoplasia maligna da base da lingua
+C02,Neoplasia maligna de outras partes e de partes nao especificadas da lingua
+C04,Neoplasia maligna do assoalho da boca
+C05,Neoplasia maligna do palato
+C06,Neoplasia maligna de outras partes e de partes nao especificadas da boca
+C07,Neoplasia maligna da glandula parotida
+C09,Neoplasia maligna da amigdala
+C10,Neoplasia maligna da orofaringe
+C11,Neoplasia maligna da nasofaringe
+C12,Neoplasia maligna do seio piriforme
+C13,Neoplasia maligna da hipofaringe
+C14,Neoplasia maligna de outras localizacoes da cavidade oral e faringe
+C15,Neoplasia maligna do esofago
+C16,Neoplasia maligna do estomago
+C17,Neoplasia maligna do intestino delgado
+C18,Neoplasia maligna do colon
+C19,Neoplasia maligna da juncao retossigmoide
+C20,Neoplasia maligna do reto
+C21,Neoplasia maligna do anus e do canal anal
+C22,Neoplasia maligna do figado e das vias biliares intra-hepaticas
+C23,Neoplasia maligna da vesicula biliar
+C24,Neoplasia maligna de outras partes das vias biliares
+C25,Neoplasia maligna do pancreas
+C30,Neoplasia maligna da cavidade nasal e do ouvido medio
+C31,Neoplasia maligna dos seios da face
+C32,Neoplasia maligna da laringe
+C33,Neoplasia maligna da traqueia
+C34,Neoplasia maligna dos bronquios e dos pulmoes
+C37,Neoplasia maligna do timo
+C38,Neoplasia maligna do coracao mediastino e pleura
+C39,Neoplasia maligna de outras localizacoes do aparelho respiratorio
+C40,Neoplasia maligna dos ossos e cartilagens articulares dos membros
+C41,Neoplasia maligna dos ossos e cartilagens articulares de outras localizacoes
+C43,Melanoma maligno da pele
+C44,Outras neoplasias malignas da pele
+C45,Mesotelioma
+C46,Sarcoma de Kaposi
+C47,Neoplasia maligna dos nervos perifericos e do sistema nervoso autonomo
+C48,Neoplasia maligna do retroperitonio e do peritonio
+C49,Neoplasia maligna do tecido conjuntivo e de outros tecidos moles
+C50,Neoplasia maligna da mama
+C51,Neoplasia maligna da vulva
+C52,Neoplasia maligna da vagina
+C53,Neoplasia maligna do colo do utero
+C54,Neoplasia maligna do corpo do utero
+C55,Neoplasia maligna do utero porcao nao especificada
+C56,Neoplasia maligna do ovario
+C57,Neoplasia maligna de outros orgaos genitais femininos
+C58,Neoplasia maligna da placenta
+C60,Neoplasia maligna do penis
+C61,Neoplasia maligna da prostata
+C62,Neoplasia maligna dos testiculos
+C63,Neoplasia maligna de outros orgaos genitais masculinos
+C64,Neoplasia maligna do rim exceto pelve renal
+C65,Neoplasia maligna da pelve renal
+C67,Neoplasia maligna da bexiga
+C69,Neoplasia maligna do olho e anexos
+C70,Neoplasia maligna das meninges
+C71,Neoplasia maligna do encefalo
+C72,Neoplasia maligna da medula espinhal nervos cranianos e outras partes do SNC
+C73,Neoplasia maligna da glandula tireoide
+C74,Neoplasia maligna da glandula supra-renal
+C76,Neoplasia maligna de outras localizacoes mal definidas
+C77,Neoplasia maligna secundaria dos ganglios linfaticos
+C78,Neoplasia maligna secundaria dos orgaos respiratorios e digestivos
+C79,Neoplasia maligna secundaria de outras localizacoes
+C80,Neoplasia maligna sem especificacao de localizacao
+C81,Doenca de Hodgkin
+C82,Linfoma nao-Hodgkin folicular
+C83,Linfoma nao-Hodgkin difuso
+C84,Linfomas de celulas T cutaneos e perifericos
+C85,Linfoma nao-Hodgkin de outros tipos e tipo nao especificado
+C90,Mieloma multiplo e neoplasias malignas de plasmocitos
+C91,Leucemia linfoide
+C92,Leucemia mieloide
+C95,Leucemia de tipo celular nao especificado
+C97,Neoplasias malignas de localizacoes multiplas independentes
+D00,Carcinoma in situ da cavidade oral do esofago e do estomago
+D01,Carcinoma in situ de outros orgaos digestivos
+D02,Carcinoma in situ do ouvido medio e do aparelho respiratorio
+D03,Melanoma in situ
+D04,Carcinoma in situ da pele
+D05,Carcinoma in situ da mama
+D06,Carcinoma in situ do colo do utero
+D07,Carcinoma in situ de outros orgaos genitais
+D09,Carcinoma in situ de outras localizacoes
+D10,Neoplasia benigna da boca e da faringe
+D11,Neoplasia benigna de glandulas salivares maiores
+D12,Neoplasia benigna do colon reto canal anal e anus
+D13,Neoplasia benigna de outras partes e de partes mal definidas do aparelho digestivo
+D14,Neoplasia benigna do ouvido medio e do aparelho respiratorio
+D15,Neoplasia benigna de outros orgaos intratoracicos
+D16,Neoplasia benigna de osso e de cartilagem articular
+D17,Neoplasia lipomatosa benigna
+D18,Hemangioma e linfangioma de qualquer localizacao
+D19,Neoplasia benigna do tecido mesotelial
+D20,Neoplasia benigna de tecido mole do retroperitonio e do peritonio
+D21,Outras neoplasias benignas do tecido conjuntivo e de outros tecidos moles
+D22,Nevos melanociticos
+D23,Outras neoplasias benignas da pele
+D24,Neoplasia benigna da mama
+D25,Leiomioma do utero
+D26,Outras neoplasias benignas do utero
+D27,Neoplasia benigna do ovario
+D28,Neoplasia benigna de outros orgaos genitais femininos
+D29,Neoplasia benigna dos orgaos genitais masculinos
+D30,Neoplasia benigna dos orgaos urinarios
+D31,Neoplasia benigna do olho e anexos
+D32,Neoplasia benigna das meninges
+D33,Neoplasia benigna do encefalo e de outras partes do SNC
+D34,Neoplasia benigna da glandula tireoide
+D35,Neoplasia benigna de outras glandulas endocrinas
+D36,Neoplasia benigna de outras localizacoes
+D37,Neoplasia de comportamento incerto dos orgaos digestivos
+D38,Neoplasia de comportamento incerto do ouvido medio e dos orgaos respiratorios
+D39,Neoplasia de comportamento incerto dos orgaos genitais femininos
+D40,Neoplasia de comportamento incerto dos orgaos genitais masculinos
+D41,Neoplasia de comportamento incerto dos orgaos urinarios
+D42,Neoplasia de comportamento incerto das meninges
+D43,Neoplasia de comportamento incerto do encefalo e do SNC
+D44,Neoplasia de comportamento incerto das glandulas endocrinas
+D45,Policitemia vera
+D46,Sindromes mielodisplasicas
+D47,Outras neoplasias de comportamento incerto do tecido linfatico hematopoietico
+D48,Neoplasia de comportamento incerto de outras localizacoes
+D50,Anemia por deficiencia de ferro
+D51,Anemia por deficiencia de vitamina B12
+D52,Anemia por deficiencia de folato
+D53,Outras anemias nutricionais
+D55,Anemia devida a transtornos enzimaticos
+D56,Talassemia
+D57,Transtornos falciformes
+D58,Outras anemias hemoliticas hereditarias
+D59,Anemia hemolitica adquirida
+D60,Aplasia pura da serie vermelha adquirida
+D61,Outras anemias aplasticas
+D62,Anemia aguda pos-hemorragica
+D63,Anemia em doencas cronicas classificadas em outra parte
+D64,Outras anemias
+D65,Coagulacao intravascular disseminada
+D66,Deficiencia hereditaria do fator VIII
+D67,Deficiencia hereditaria do fator IX
+D68,Outros defeitos da coagulacao
+D69,Purpura e outras afeccoes hemorragicas
+D70,Agranulocitose
+D71,Transtornos funcionais dos neutrofilos polimorfonucleares
+D72,Outros transtornos dos globulos brancos
+D73,Doencas do baco
+D74,Metemoglobinemia
+D75,Outras doencas do sangue e dos orgaos hematopoieticos
+D76,Algumas doencas que envolvem o tecido linforreticular e o sistema reticulohistiocitico
+D77,Outros transtornos do sangue em doencas classificadas em outra parte
+D80,Imunodeficiencia com predominancia de defeitos de anticorpos
+D81,Deficiencias imunitarias combinadas
+D82,Imunodeficiencia associada com outros defeitos major
+D83,Imunodeficiencia comum variavel
+D84,Outras imunodeficiencias
+D86,Sarcoidose
+D89,Outros transtornos que comprometem o mecanismo imunitario
+F00,Demencia na doenca de Alzheimer
+F01,Demencia vascular
+F02,Demencia em outras doencas classificadas em outra parte
+F03,Demencia nao especificada
+F04,Sindrome amnesica organica nao induzida pelo alcool ou por outras substancias psicoativas
+F05,Delirium nao induzido pelo alcool ou por outras substancias psicoativas
+F06,Outros transtornos mentais devidos a lesao e disfuncao cerebral e a doenca fisica
+F07,Transtornos de personalidade e do comportamento devidos a doenca lesao e disfuncao cerebral
+F09,Transtorno mental organico ou sintomatico nao especificado
+F10,Transtornos mentais e comportamentais devidos ao uso de alcool
+F11,Transtornos mentais e comportamentais devidos ao uso de opioides
+F12,Transtornos mentais e comportamentais devidos ao uso de cannabinoides
+F13,Transtornos mentais e comportamentais devidos ao uso de sedativos ou hipnoticos
+F14,Transtornos mentais e comportamentais devidos ao uso de cocaina
+F15,Transtornos mentais e comportamentais devidos ao uso de outros estimulantes
+F16,Transtornos mentais e comportamentais devidos ao uso de alucinogenos
+F17,Transtornos mentais e comportamentais devidos ao uso de fumo
+F18,Transtornos mentais e comportamentais devidos ao uso de solventes volateis
+F19,Transtornos mentais e comportamentais devidos ao uso de multiplas drogas
+F20,Esquizofrenia
+F21,Transtorno esquizotipico
+F22,Transtornos delirantes persistentes
+F23,Transtornos psicoticos agudos e transitorios
+F24,Transtorno delirante induzido
+F25,Transtornos esquizoafetivos
+F28,Outros transtornos psicoticos nao-organicos
+F29,Psicose nao-organica nao especificada
+F30,Episodio maniaco
+F31,Transtorno afetivo bipolar
+F32,Episodios depressivos
+F33,Transtorno depressivo recorrente
+F34,Transtornos de humor persistentes
+F38,Outros transtornos do humor
+F39,Transtorno do humor nao especificado
+F40,Transtornos fobico-ansiosos
+F41,Outros transtornos ansiosos
+F42,Transtorno obsessivo-compulsivo
+F43,Reacoes ao estresse grave e transtornos de adaptacao
+F44,Transtornos dissociativos
+F45,Transtornos somatoformes
+F48,Outros transtornos neuroticos
+F50,Transtornos da alimentacao
+F51,Transtornos nao-organicos do sono devidos a fatores emocionais
+F53,Transtornos mentais e comportamentais associados ao puerperio
+F55,Abuso de substancias que nao produzem dependencia
+F60,Transtornos especificos da personalidade
+F61,Transtornos mistos da personalidade e outros transtornos da personalidade
+F63,Transtornos dos habitos e dos impulsos
+F64,Transtornos da identidade sexual
+F65,Transtornos da preferencia sexual
+F66,Transtornos psicologicos e comportamentais associados ao desenvolvimento sexual
+F68,Outros transtornos da personalidade e do comportamento do adulto
+F69,Transtorno da personalidade e do comportamento do adulto nao especificado
+F70,Retardo mental leve
+F71,Retardo mental moderado
+F72,Retardo mental grave
+F73,Retardo mental profundo
+F78,Outro retardo mental
+F79,Retardo mental nao especificado
+F80,Transtornos especificos do desenvolvimento da fala e da linguagem
+F81,Transtornos especificos do desenvolvimento das habilidades escolares
+F82,Transtorno especifico do desenvolvimento motor
+F84,Transtornos globais do desenvolvimento
+F88,Outros transtornos do desenvolvimento psicologico
+F89,Transtorno do desenvolvimento psicologico nao especificado
+F90,Transtornos hipercinaticos
+F91,Disturbios de conduta
+F92,Transtornos mistos de conduta e das emocoes
+F93,Transtornos emocionais com inicio especificamente na infancia
+F94,Transtornos do funcionamento social com inicio especificamente na infancia
+F95,Transtornos de tique
+F98,Outros transtornos comportamentais e emocionais com inicio na infancia e adolescencia
+F99,Transtorno mental nao especificado
+G00,Meningite bacteriana nao classificada em outra parte
+G01,Meningite em doencas bacterianas classificadas em outra parte
+G02,Meningite em outras doencas infecciosas e parasitarias classificadas em outra parte
+G03,Meningite devida a outras causas e a causas nao especificadas
+G04,Encefalite mielite e encefalomielite
+G05,Encefalite mielite e encefalomielite em doencas classificadas em outra parte
+G06,Abscesso e granuloma intracranianos e intra-raquidianos
+G08,Flebite e tromboflebite intracranianas e intra-raquidianas
+G09,Sequelas de doencas inflamatorias do sistema nervoso central
+G10,Doenca de Huntington
+G11,Ataxia hereditaria
+G12,Atrofia muscular espinhal e sindromes correlatas
+G20,Doenca de Parkinson
+G21,Parkinsonismo secundario
+G23,Outras doencas degenerativas dos ganglios da base
+G24,Distonia
+G25,Outras doencas extrapiramidais e transtornos dos movimentos
+G30,Doenca de Alzheimer
+G31,Outras doencas degenerativas do sistema nervoso nao classificadas em outra parte
+G35,Esclerose multipla
+G36,Outras desmielinizacoes disseminadas agudas
+G37,Outras doencas desmielinizantes do SNC
+G40,Epilepsia
+G41,Estado de mal epileptico
+G43,Enxaqueca
+G44,Outras sindromes de algias cefalicas
+G45,Acidentes vasculares cerebrais isquemicos transitorios e sindromes correlatas
+G46,Sindromes vasculares cerebrais em doencas cerebrovasculares
+G47,Disturbios do sono
+G50,Transtornos do nervo trigemeo
+G51,Transtornos do nervo facial
+G52,Transtornos de outros nervos cranianos
+G53,Transtornos dos nervos cranianos em doencas classificadas em outra parte
+G54,Transtornos das raizes e dos plexos nervosos
+G55,Compressoes das raizes e dos plexos nervosos em doencas classificadas em outra parte
+G56,Mononeuropatias do membro superior
+G57,Mononeuropatias do membro inferior
+G58,Outras mononeuropatias
+G59,Mononeuropatia em doencas classificadas em outra parte
+G60,Neuropatia hereditaria e idiopatica
+G61,Polineuropatia inflamatoria
+G62,Outras polineuropatias
+G63,Polineuropatia em doencas classificadas em outra parte
+G64,Outros transtornos do sistema nervoso periferico
+G70,Miastenia gravis e outros transtornos neuromusculares
+G71,Transtornos primarios dos musculos
+G72,Outras miopatias
+G73,Transtornos da juncao mioneural e dos musculos em doencas classificadas em outra parte
+G80,Paralisia cerebral
+G81,Hemiplegia
+G82,Paraplegia e tetraplegia
+G83,Outras sindromes paraliticas
+G90,Transtornos do sistema nervoso autonomo
+G91,Hidrocefalia
+G92,Encefalopatia toxica
+G93,Outros transtornos do encefalo
+G95,Outras doencas da medula espinhal
+G96,Outros transtornos do sistema nervoso central
+G97,Transtornos pos-procedimento do sistema nervoso nao classificados em outra parte
+G98,Outros transtornos do sistema nervoso nao classificados em outra parte
+G99,Outros transtornos do sistema nervoso em doencas classificadas em outra parte
+H00,Hordeolo e calazio
+H01,Outras inflamacoes da palpebra
+H02,Outros transtornos da palpebra
+H03,Transtornos da palpebra em doencas classificadas em outra parte
+H04,Transtornos do aparelho lacrimal
+H05,Transtornos da orbita
+H06,Transtornos do aparelho lacrimal e da orbita em doencas classificadas em outra parte
+H10,Conjuntivite
+H11,Outros transtornos da conjuntiva
+H13,Transtornos da conjuntiva em doencas classificadas em outra parte
+H15,Transtornos da esclerotica
+H16,Ceratite
+H17,Cicatrizes e opacidades da cornea
+H18,Outros transtornos da cornea
+H19,Transtornos da esclerotica e da cornea em doencas classificadas em outra parte
+H20,Iridociclite
+H21,Outros transtornos da iris e do corpo ciliar
+H22,Transtornos da iris e do corpo ciliar em doencas classificadas em outra parte
+H25,Catarata senil
+H26,Outras cataratas
+H27,Outros transtornos do cristalino
+H28,Catarata e outros transtornos do cristalino em doencas classificadas em outra parte
+H30,Inflamacao coriorretiniana
+H31,Outros transtornos da coroide
+H32,Transtornos coriorretinianos em doencas classificadas em outra parte
+H33,Descolamentos e defeitos da retina
+H34,Oclusoes vasculares da retina
+H35,Outros transtornos da retina
+H36,Transtornos da retina em doencas classificadas em outra parte
+H40,Glaucoma
+H42,Glaucoma em doencas classificadas em outra parte
+H43,Transtornos do humor vitreo
+H44,Transtornos do globo ocular
+H46,Neurite optica
+H47,Outros transtornos do nervo optico e das vias opticas
+H48,Transtornos do nervo optico em doencas classificadas em outra parte
+H49,Estrabismo paralitico
+H50,Outros tipos de estrabismo
+H51,Outros transtornos do movimento binocular
+H52,Transtornos da refracao e da acomodacao
+H53,Disturbios visuais
+H54,Cegueira e visao subnormal
+H55,Nistagmo e outros movimentos irregulares do olho
+H57,Outros transtornos do olho e anexos
+H58,Outros transtornos do olho e anexos em doencas classificadas em outra parte
+H59,Transtornos do olho e anexos pos-procedimento nao classificados em outra parte
+H60,Otite externa
+H61,Outros transtornos do ouvido externo
+H62,Transtornos do ouvido externo em doencas classificadas em outra parte
+H65,Otite media nao-supurativa
+H66,Otite media supurativa e as nao especificadas
+H67,Otite media em doencas classificadas em outra parte
+H68,Inflamacao e obstrucao da trompa de Eustaquio
+H69,Outros transtornos da trompa de Eustaquio
+H70,Mastoidite e afeccoes correlatas
+H71,Colesteatoma do ouvido medio
+H72,Perfuracao da membrana do timpano
+H73,Outros transtornos da membrana do timpano
+H74,Outros transtornos do ouvido medio e da mastoide
+H75,Outros transtornos do ouvido medio e da mastoide em doencas classificadas em outra parte
+H80,Otosclerose
+H81,Transtornos da funcao vestibular
+H82,Sindromes vertiginosas em doencas classificadas em outra parte
+H83,Outros transtornos do ouvido interno
+H90,Perda de audicao por transtorno de conducao e/ou neurossensorial
+H91,Outras perdas de audicao
+H92,Otalgia e secrecao auditiva
+H93,Outros transtornos do ouvido nao classificados em outra parte
+H94,Outros transtornos do ouvido em doencas classificadas em outra parte
+H95,Transtornos do ouvido e da apofise mastoide pos-procedimento
+I00,Febre reumatica sem mencao de comprometimento do coracao
+I01,Febre reumatica com comprometimento do coracao
+I02,Coreia reumatica
+I05,Doencas reumaticas da valva mitral
+I06,Doencas reumaticas da valva aortica
+I07,Doencas reumaticas da valva tricuspide
+I08,Doencas de multiplas valvas
+I09,Outras doencas reumaticas do coracao
+I10,Hipertensao essencial
+I11,Doenca cardiaca hipertensiva
+I12,Doenca renal hipertensiva
+I13,Doenca cardiaca e renal hipertensiva
+I15,Hipertensao secundaria
+I20,Angina pectoris
+I21,Infarto agudo do miocardio
+I22,Infarto do miocardio recorrente
+I23,Algumas complicacoes atuais consequentes ao infarto agudo do miocardio
+I24,Outras doencas isquemicas agudas do coracao
+I25,Doenca isquemica cronica do coracao
+I26,Embolia pulmonar
+I27,Outras formas de doenca cardiaca pulmonar
+I28,Outras doencas dos vasos pulmonares
+I30,Pericardite aguda
+I31,Outras doencas do pericardio
+I33,Endocardite aguda e subaguda
+I34,Transtornos nao-reumaticos da valva mitral
+I35,Transtornos nao-reumaticos da valva aortica
+I36,Transtornos nao-reumaticos da valva tricuspide
+I37,Transtornos da valva pulmonar
+I38,Endocardite de valva nao especificada
+I40,Miocardite aguda
+I42,Cardiomiopatia
+I44,Bloqueio atrioventricular e do ramo esquerdo
+I45,Outros transtornos de conducao
+I46,Parada cardiaca
+I47,Taquicardia paroxistica
+I48,Flutter e fibrilacao atrial
+I49,Outras arritmias cardiacas
+I50,Insuficiencia cardiaca
+I51,Complicacoes de cardiopatias e doencas cardiacas mal definidas
+I60,Hemorragia subaracnoide
+I61,Hemorragia intracerebral
+I62,Outras hemorragias intracranianas nao-traumaticas
+I63,Infarto cerebral
+I64,Acidente vascular cerebral nao especificado como hemorragico ou isquemico
+I65,Oclusao e estenose de arterias pre-cerebrais
+I66,Oclusao e estenose de arterias cerebrais
+I67,Outras doencas cerebrovasculares
+I69,Sequelas de doencas cerebrovasculares
+I70,Aterosclerose
+I71,Aneurisma e disseccao da aorta
+I72,Outros aneurismas
+I73,Outras doencas vasculares perifericas
+I74,Embolia e trombose arteriais
+I77,Outros transtornos de arterias e arteriolas
+I78,Doencas dos capilares
+I79,Transtornos de arterias arteriolas e capilares em doencas classificadas em outra parte
+I80,Flebite e tromboflebite
+I81,Trombose da veia porta
+I82,Outra embolia e trombose venosas
+I83,Varizes dos membros inferiores
+I84,Hemorroidas
+I85,Varizes esofagianas
+I86,Varizes de outras localizacoes
+I87,Outros transtornos das veias
+I88,Linfadenite nao especifica
+I89,Outros transtornos nao-infecciosos dos vasos linfaticos e dos ganglios linfaticos
+I95,Hipotensao
+I97,Transtornos do aparelho circulatorio pos-procedimento nao classificados em outra parte
+I99,Outros transtornos do aparelho circulatorio
+J00,Nasofaringite aguda
+J01,Sinusite aguda
+J02,Faringite aguda
+J03,Amigdalite aguda
+J04,Laringite e traqueite agudas
+J05,Laringite obstrutiva aguda e epiglotite
+J06,Infeccoes agudas das vias aereas superiores de localizacoes multiplas e nao especificadas
+J09,Influenza devida a virus identificado da gripe aviaria
+J10,Influenza devida a outro virus da influenza identificado
+J11,Influenza devida a virus nao identificado
+J12,Pneumonia viral nao classificada em outra parte
+J13,Pneumonia devida a Streptococcus pneumoniae
+J14,Pneumonia devida a Haemophilus infuenzae
+J15,Pneumonia bacteriana nao classificada em outra parte
+J16,Pneumonia devida a outros microorganismos infecciosos
+J17,Pneumonia em doencas classificadas em outra parte
+J18,Pneumonia por microorganismo nao especificado
+J20,Bronquite aguda
+J21,Bronquiolite aguda
+J22,Infeccoes agudas nao especificada das vias aereas inferiores
+J30,Rinite alergica e vasomotora
+J31,Rinite faringite e rinofaringite cronicas
+J32,Sinusite cronica
+J33,Polipo nasal
+J34,Outros transtornos do nariz e dos seios paranasais
+J35,Doencas cronicas das amigdalas e das adenoides
+J36,Abscesso periamigdaliano
+J37,Laringite e laringotraqueite cronicas
+J38,Doencas das cordas vocais e da laringe nao classificadas em outra parte
+J39,Outras doencas das vias aereas superiores
+J40,Bronquite nao especificada como aguda ou cronica
+J41,Bronquite cronica simples e a mucopurulenta
+J42,Bronquite cronica nao especificada
+J43,Enfisema
+J44,Outras doencas pulmonares obstrutivas cronicas
+J45,Asma
+J46,Estado de mal asmatico
+J47,Bronquiectasia
+J60,Pneumoconiose dos mineiros de carvao
+J61,Pneumoconiose devida a amianto e outras fibras minerais
+J62,Pneumoconiose devida a poeira que contem silica
+J63,Pneumoconiose devida a outras poeiras inorganicas
+J64,Pneumoconiose nao especificada
+J65,Pneumoconiose associada com tuberculose
+J66,Doenca das vias aereas devida a poeiras organicas especificas
+J67,Pneumonite de hipersensibilidade devida a poeiras organicas
+J68,Afeccoes respiratorias devidas a inalacao de produtos quimicos gases fumacas e vapores
+J69,Pneumonite devida a solidos e liquidos
+J70,Afeccoes respiratorias devidas a outros agentes externos
+J80,Sindrome do desconforto respiratorio do adulto
+J81,Edema pulmonar
+J82,Eosinofilia pulmonar nao classificada em outra parte
+J84,Outras doencas pulmonares intersticiais
+J85,Abscesso do pulmao e do mediastino
+J86,Piotorax
+J90,Derrame pleural nao classificado em outra parte
+J91,Derrame pleural em afeccoes classificadas em outra parte
+J92,Placas pleurais
+J93,Pneumotorax
+J94,Outras afeccoes pleurais
+J95,Transtornos do aparelho respiratorio pos-procedimento nao classificados em outra parte
+J96,Insuficiencia respiratoria nao classificada de outra parte
+J98,Outros transtornos respiratorios
+J99,Transtornos respiratorios em doencas classificadas em outra parte
+K00,Disturbios do desenvolvimento e da erupcao dos dentes
+K01,Dentes inclusos e impactados
+K02,Carie dentaria
+K03,Outras doencas dos tecidos duros dos dentes
+K04,Doencas da polpa e dos tecidos periapicais
+K05,Gengivite e doencas periodontais
+K06,Outros transtornos da gengiva e do rebordo alveolar sem dentes
+K07,Anomalias dentofaciais incluindo ma oclusao
+K08,Outros transtornos dos dentes e de suas estruturas de sustentacao
+K09,Cistos da regiao bucal nao classificados em outra parte
+K10,Outras doencas dos maxilares
+K11,Doencas das glandulas salivares
+K12,Estomatite e lesoes correlatas
+K13,Outras doencas do labio e da mucosa oral
+K14,Doencas da lingua
+K20,Esofagite
+K21,Doenca de refluxo gastroesofagico
+K22,Outras doencas do esofago
+K25,Ulcera gastrica
+K26,Ulcera duodenal
+K27,Ulcera peptica de localizacao nao especificada
+K28,Ulcera gastrojejunal
+K29,Gastrite e duodenite
+K30,Dispepsia
+K31,Outras doencas do estomago e do duodeno
+K35,Apendicite aguda
+K36,Outras formas de apendicite
+K37,Apendicite sem outras especificacoes
+K38,Outras doencas do apendice
+K40,Hernia inguinal
+K41,Hernia femoral
+K42,Hernia umbilical
+K43,Hernia ventral
+K44,Hernia diafragmatica
+K45,Outras hernias abdominais
+K46,Hernia abdominal nao especificada
+K50,Doenca de Crohn
+K51,Colite ulcerativa
+K52,Outras gastroenterites e colites nao-infecciosas
+K55,Transtornos vasculares do intestino
+K56,Ileo paralitico e obstrucao intestinal sem hernia
+K57,Doenca diverticular do intestino
+K58,Sindrome do colon irritavel
+K59,Outros transtornos funcionais do intestino
+K60,Fissura e fistula das regioes anal e retal
+K61,Abscesso das regioes anal e retal
+K62,Outras doencas do anus e do reto
+K63,Outras doencas do intestino
+K65,Peritonite
+K66,Outros transtornos do peritonio
+K67,Transtornos do peritonio em doencas infecciosas classificadas em outra parte
+K70,Doenca alcoolica do figado
+K71,Doenca toxica do figado
+K72,Insuficiencia hepatica nao classificada em outra parte
+K73,Hepatite cronica nao classificada em outra parte
+K74,Fibrose e cirrose hepaticas
+K75,Outras doencas inflamatorias do figado
+K76,Outras doencas do figado
+K77,Transtornos do figado em doencas classificadas em outra parte
+K80,Colelitíase
+K81,Colecistite
+K82,Outras doencas da vesicula biliar
+K83,Outras doencas das vias biliares
+K85,Pancreatite aguda
+K86,Outras doencas do pancreas
+K87,Transtornos da vesicula biliar do trato biliar e do pancreas em doencas classificadas em outra parte
+K90,Ma absorcao intestinal
+K91,Transtornos do aparelho digestivo pos-procedimento nao classificados em outra parte
+K92,Outras doencas do aparelho digestivo
+K93,Transtornos de outros orgaos digestivos em doencas classificadas em outra parte
+L00,Sindrome da pele escaldada estafilococica do recem-nascido
+L01,Impetigo
+L02,Abscesso cutaneo furunculo e antraz
+L03,Celulite
+L04,Linfadenite aguda
+L05,Cisto pilonidal
+L08,Outras infeccoes localizadas da pele e do tecido subcutaneo
+L10,Penfigo
+L11,Outras afeccoes acantoliticas
+L12,Penfigoide
+L13,Outras afeccoes bolhosas
+L14,Afeccoes bolhosas em doencas classificadas em outra parte
+L20,Dermatite atopica
+L21,Dermatite seborreica
+L22,Dermatite das fraldas
+L23,Dermatites alergicas de contato
+L24,Dermatites de contato por irritantes
+L25,Dermatite de contato nao especificada
+L26,Dermatite esfoliativa
+L27,Dermatite devida a substancias de uso interno
+L28,Liquen simples cronico e prurigo
+L29,Prurido
+L30,Outras dermatites
+L40,Psoriase
+L41,Parapsoríase
+L42,Pitiriase rosea
+L43,Liquen plano
+L44,Outros transtornos papuloescamosos
+L45,Transtornos papuloescamosos em doencas classificadas em outra parte
+L50,Urticaria
+L51,Eritema multiforme
+L52,Eritema nodoso
+L53,Outras afeccoes eritematosas
+L54,Eritema em doencas classificadas em outra parte
+L55,Queimadura solar
+L56,Outras alteracoes agudas da pele devidas a radiacao ultravioleta
+L57,Alteracoes da pele devidas a exposicao cronica a radiacao nao-ionizante
+L58,Radiodermatite
+L59,Outros transtornos da pele e do tecido subcutaneo relacionados com a radiacao
+L60,Transtornos das unhas
+L62,Transtornos das unhas em doencas classificadas em outra parte
+L63,Alopecia areata
+L64,Alopecia androgena
+L65,Outra perda de cabelos e pelos nao-cicatricial
+L66,Alopecia cicatricial
+L67,Anomalias da cor e do pedunculo dos cabelos e dos pelos
+L68,Hipertricose
+L70,Acne
+L71,Rosacea
+L72,Cistos foliculares da pele e do tecido subcutaneo
+L73,Outras afeccoes foliculares
+L74,Transtornos das glandulas sudoriparas ecrinas
+L75,Transtornos das glandulas sudoriparas apocrinas
+L80,Vitiligo
+L81,Outros transtornos da pigmentacao
+L82,Ceratose seborreica
+L83,Acantose nigricans
+L84,Calos e calosidades
+L85,Outros tipos de espessamento epidermico
+L86,Ceratoderma em doencas classificadas em outra parte
+L87,Transtornos da eliminacao transepidermica
+L88,Piodermite gangrenosa
+L89,Ulcera de decubito
+L90,Transtornos atroficos da pele
+L91,Transtornos hipertroficos da pele
+L92,Transtornos granulomatosos da pele e do tecido subcutaneo
+L93,Lupus eritematoso
+L94,Outras afeccoes localizadas do tecido conjuntivo
+L95,Vasculite limitada a pele nao classificada em outra parte
+L97,Ulcera dos membros inferiores nao classificada em outra parte
+L98,Outros transtornos da pele e do tecido subcutaneo nao classificados em outra parte
+L99,Outros transtornos da pele e do tecido subcutaneo em doencas classificadas em outra parte
+M00,Artrite piogenica
+M01,Infeccoes diretas da articulacao em doencas infecciosas classificadas em outra parte
+M02,Artropatias reacionais
+M03,Artropatias pos-infecciosas e reacionais em doencas classificadas em outra parte
+M05,Artrite reumatoide soro-positiva
+M06,Outras artrites reumatoides
+M07,Artropatias psoriaticas e enteropaticas
+M08,Artrite juvenil
+M10,Gota
+M11,Outras artropatias por deposicao de cristais
+M12,Outras artropatias especificas
+M13,Outras artrites
+M14,Artropatias em outras doencas classificadas em outra parte
+M15,Poliartrose
+M16,Coxartrose
+M17,Gonartrose
+M18,Artrose da primeira articulacao carpometacarpiana
+M19,Outras artroses
+M20,Deformidades adquiridas dos dedos das maos e dos pes
+M21,Outras deformidades adquiridas dos membros
+M22,Transtornos da rotula
+M23,Transtornos internos dos joelhos
+M24,Outros transtornos articulares especificos
+M25,Outros transtornos articulares nao classificados em outra parte
+M30,Poliarterite nodosa e afeccoes correlatas
+M31,Outras vasculopatias necrotizantes
+M32,Lupus eritematoso disseminado
+M33,Dermatopolimiosite
+M34,Esclerose sistemica
+M35,Outras afeccoes sistemicas do tecido conjuntivo
+M36,Transtornos sistemicos do tecido conjuntivo em doencas classificadas em outra parte
+M40,Cifose e lordose
+M41,Escoliose
+M42,Osteocondrose da coluna vertebral
+M43,Outras dorsopatias deformantes
+M45,Espondilite anquilosante
+M46,Outras espondilopatias inflamatorias
+M47,Espondilose
+M48,Outras espondilopatias
+M49,Espondilopatias em doencas classificadas em outra parte
+M50,Transtornos dos discos cervicais
+M51,Outros transtornos de discos intervertebrais
+M53,Outras dorsopatias nao classificadas em outra parte
+M54,Dorsalgia
+M60,Miosite
+M61,Calcificacao e ossificacao do musculo
+M62,Outros transtornos musculares
+M63,Transtornos de musculos em doencas classificadas em outra parte
+M65,Sinovite e tenossinovite
+M66,Ruptura espontanea de sinovia e de tendao
+M67,Outros transtornos das sinovias e dos tendoes
+M68,Transtornos de sinovias e de tendoes em doencas classificadas em outra parte
+M70,Transtornos dos tecidos moles relacionados com o uso excessivo e a pressao
+M71,Outras bursopatias
+M72,Transtornos fibroblasticos
+M73,Transtornos dos tecidos moles em doencas classificadas em outra parte
+M75,Lesoes do ombro
+M76,Entesopatias dos membros inferiores excluindo o pe
+M77,Outras entesopatias
+M79,Outros transtornos dos tecidos moles nao classificados em outra parte
+M80,Osteoporose com fratura patologica
+M81,Osteoporose sem fratura patologica
+M82,Osteoporose em doencas classificadas em outra parte
+M83,Osteomalacia do adulto
+M84,Transtornos da continuidade do osso
+M85,Outros transtornos da densidade e da estrutura osseas
+M86,Osteomielite
+M87,Osteonecrose
+M88,Doenca de Paget do osso
+M89,Outros transtornos osseos
+M90,Osteopatias em doencas classificadas em outra parte
+M91,Osteocondrose juvenil do quadril e da pelve
+M92,Outras osteocondroses juvenis
+M93,Outras osteocondropatias
+M94,Outros transtornos das cartilagens
+M95,Outras deformidades adquiridas do sistema osteomuscular e do tecido conjuntivo
+M96,Transtornos osteomusculares pos-procedimento nao classificados em outra parte
+M99,Lesoes biomecanicas nao classificadas em outra parte
+N00,Sindrome nefritica aguda
+N01,Sindrome nefritica rapidamente progressiva
+N02,Hematuria recidivante e persistente
+N03,Sindrome nefritica cronica
+N04,Sindrome nefrotica
+N05,Sindrome nefritica nao especificada
+N10,Nefrite tubulo-intersticial aguda
+N11,Nefrite tubulo-intersticial cronica
+N12,Nefrite tubulo-intersticial nao especificada como aguda ou cronica
+N13,Uropatia obstrutiva e por refluxo
+N14,Afeccoes tubulares e tubulo-intersticiais induzidas por drogas e metais pesados
+N15,Outras doencas renais tubulo-intersticiais
+N17,Insuficiencia renal aguda
+N18,Insuficiencia renal cronica
+N19,Insuficiencia renal nao especificada
+N20,Calculose do rim e do ureter
+N21,Calculo do trato urinario inferior
+N23,Colica nefretica nao especificada
+N25,Transtornos resultantes de funcao renal tubular alterada
+N26,Rim contraido nao especificado
+N27,Hipoplasia renal de causa desconhecida
+N28,Outros transtornos do rim e do ureter nao classificados em outra parte
+N30,Cistite
+N31,Disfuncoes neuromusculares da bexiga nao classificadas em outra parte
+N32,Outros transtornos da bexiga
+N34,Uretrite e sindrome uretral
+N35,Estenose da uretra
+N36,Outros transtornos da uretra
+N37,Transtornos da uretra em doencas classificadas em outra parte
+N39,Outros transtornos do trato urinario
+N40,Hiperplasia da prostata
+N41,Doencas inflamatorias da prostata
+N42,Outras afeccoes da prostata
+N43,Hidrocele e espermatocele
+N44,Torcao do testiculo
+N45,Orquite e epididimite
+N46,Infertilidade masculina
+N47,Prepucio redundante fimose e parafimose
+N48,Outros transtornos do penis
+N49,Transtornos inflamatorios de orgaos genitais masculinos nao classificados em outra parte
+N50,Outros transtornos dos orgaos genitais masculinos
+N51,Transtornos dos orgaos genitais masculinos em doencas classificadas em outra parte
+N60,Displasias mamarias benignas
+N61,Transtornos inflamatorios da mama
+N62,Hipertrofia da mama
+N63,Nodulo mamario nao especificado
+N64,Outras doencas da mama
+N70,Salpingite e ooforite
+N71,Doenca inflamatoria do utero exceto o colo
+N72,Doenca inflamatoria do colo do utero
+N73,Outras doencas pelvicas inflamatorias femininas
+N75,Doencas da glandula de Bartholin
+N76,Outras afeccoes inflamatorias da vagina e da vulva
+N77,Ulceracao e inflamacao vulvovaginais em doencas classificadas em outra parte
+N80,Endometriose
+N81,Prolapso genital feminino
+N82,Fistulas do trato genital feminino
+N83,Transtornos nao-inflamatorios do ovario da trompa de Falopio e do ligamento largo
+N84,Polipo do trato genital feminino
+N85,Outros transtornos nao-inflamatorios do utero exceto o colo
+N86,Erosao e ectropio do colo do utero
+N87,Displasia do colo do utero
+N88,Outros transtornos nao-inflamatorios do colo do utero
+N89,Outros transtornos nao-inflamatorios da vagina
+N90,Outros transtornos nao-inflamatorios da vulva e do perineo
+N91,Menstruacao ausente escassa e pouco frequente
+N92,Menstruacao excessiva frequente e irregular
+N93,Outros sangramentos anormais do utero e da vagina
+N94,Dor e outras afeccoes associadas com os orgaos genitais femininos e com o ciclo menstrual
+N95,Transtornos da menopausa e do climaterio
+N97,Infertilidade feminina
+N99,Transtornos do trato geniturinario pos-procedimento nao classificados em outra parte
+O00,Gravidez ectopica
+O01,Mola hidatiforme
+O02,Outros produtos anormais da concepcao
+O03,Aborto espontaneo
+O04,Aborto por razoes medicas
+O05,Outros tipos de aborto
+O06,Aborto nao especificado
+O07,Tentativa falha de aborto
+O08,Complicacoes consequentes a aborto e gravidez ectopica ou molar
+O10,Hipertensao pre-existente complicando a gravidez o parto e o puerperio
+O11,Disturbio hipertensivo pre-existente com proteinuria superposta
+O12,Edema e proteinuria gestacionais sem hipertensao
+O13,Hipertensao gestacional sem proteinuria significativa
+O14,Hipertensao gestacional com proteinuria significativa
+O15,Eclampsia
+O16,Hipertensao materna nao especificada
+O20,Hemorragia do inicio da gravidez
+O21,Vomitos excessivos na gravidez
+O22,Complicacoes venosas na gravidez
+O23,Infeccoes do trato geniturinario na gravidez
+O24,Diabetes mellitus na gravidez
+O25,Desnutricao na gravidez
+O26,Assistencia materna por outras complicacoes ligadas predominantemente a gravidez
+O28,Achados anormais do rastreamento antenatal da mae
+O30,Gestacao multipla
+O31,Complicacoes especificas de gestacao multipla
+O32,Assistencia prestada a mae por motivo conhecido ou suspeito de apresentacao anormal do feto
+O33,Assistencia prestada a mae por uma desproporcao conhecida ou suspeita
+O34,Assistencia prestada a mae por anormalidades dos orgaos pelvicos
+O35,Assistencia prestada a mae por anormalidade e lesao fetais conhecidas ou suspeitas
+O36,Assistencia prestada a mae por outros problemas fetais conhecidos ou suspeitos
+O40,Polihidramnio
+O41,Outros transtornos das membranas e do liquido amniotico
+O42,Ruptura prematura de membranas
+O43,Transtornos da placenta
+O44,Placenta previa
+O45,Descolamento prematuro da placenta
+O46,Hemorragia anteparto nao classificada em outra parte
+O47,Falso trabalho de parto
+O48,Gravidez prolongada
+P00,Feto e recem-nascido afetados por afeccoes maternas
+P01,Feto e recem-nascido afetados por complicacoes maternas da gravidez
+P02,Feto e recem-nascido afetados por complicacoes da placenta cordao umbilical e membranas
+P03,Feto e recem-nascido afetados por outras complicacoes do trabalho de parto e do parto
+P04,Feto e recem-nascido afetados por influencias nocivas transmitidas via placenta ou leite materno
+P05,Crescimento fetal retardado e desnutricao fetal
+P07,Transtornos relacionados com a gestacao curta e o baixo peso ao nascer
+P08,Transtornos relacionados com a gestacao prolongada e peso elevado ao nascer
+P10,Laceracoes e hemorragia intracranianas devidas a traumatismo de parto
+P11,Outros traumatismos de parto do sistema nervoso central
+P12,Traumatismo de parto do couro cabeludo
+P13,Traumatismo esqueletico de parto
+P14,Traumatismo de parto do sistema nervoso periferico
+P15,Outros traumatismos de parto
+P20,Hipoxia intra-uterina
+P21,Asfixia ao nascer
+P22,Desconforto respiratorio do recem-nascido
+P23,Pneumonia congenita
+P24,Sindromes de aspiracao neonatal
+P25,Enfisema intersticial e afeccoes correlatas originadas no periodo perinatal
+P26,Hemorragia pulmonar originada no periodo perinatal
+P27,Doenca respiratoria cronica originada no periodo perinatal
+P28,Outras afeccoes respiratorias originadas no periodo perinatal
+P29,Transtornos cardiovasculares originados no periodo perinatal
+P35,Doencas virais congenitas
+P36,Septicemia bacteriana do recem-nascido
+P37,Outras doencas infecciosas e parasitarias congenitas
+P38,Onfalite do recem-nascido com ou sem hemorragia leve
+P39,Outras infeccoes especificas do periodo perinatal
+P50,Perda sanguinea fetal
+P51,Hemorragia umbilical do recem-nascido
+P52,Hemorragia intracraniana nao-traumatica do feto e do recem-nascido
+P53,Doenca hemorragica do feto e do recem-nascido
+P54,Outras hemorragias neonatais
+P55,Doenca hemolitica do feto e do recem-nascido
+P56,Hidropisia fetal devida a doenca hemolitica
+P57,Ictericia nuclear
+P58,Ictericia neonatal devida a outras hemolises excessivas
+P59,Ictericia neonatal devida a outras causas e as nao especificadas
+P60,Coagulacao intravascular disseminada do feto e do recem-nascido
+P61,Outros transtornos hematologicos perinatais
+P70,Transtornos transitoirios do metabolismo dos carboidratos especificos do feto e do RN
+P71,Transtornos transitorios do metabolismo do calcio e do magnesio do periodo neonatal
+P72,Outros transtornos endocrinos transitorios e neonatais
+P74,Outros disturbios metabolicos eletroiliticos transitorios neonatais
+P75,Ileo meconial
+P76,Outras obstrucoes intestinais do recem-nascido
+P77,Enterocolite necrotizante do feto e do recem-nascido
+P78,Outros transtornos do aparelho digestivo do periodo perinatal
+P80,Hipotermia do recem-nascido
+P81,Outras perturbacoes da regulacao termica do recem-nascido
+P83,Outras afeccoes comprometendo o tegumento especificas do feto e do recem-nascido
+P90,Convulsoes do recem-nascido
+P91,Outras perturbacoes da funcao cerebral do recem-nascido
+P92,Problemas de alimentacao do recem-nascido
+P93,Reacoes e intoxicacoes devidas a drogas administradas ao feto e ao recem-nascido
+P94,Transtornos do tonus muscular do recem-nascido
+P95,Morte fetal de causa nao especificada
+P96,Outras afeccoes originadas no periodo perinatal
+R00,Anomalias do batimento cardiaco
+R01,Sopros e outros ruidos cardiacos
+R02,Gangrena nao classificada em outra parte
+R03,Leitura anormal da pressao sanguinea sem diagnostico
+R04,Hemorragia das vias respiratorias
+R05,Tosse
+R06,Anormalidades da respiracao
+R07,Dor de garganta e no peito
+R09,Outros sintomas e sinais relativos aos aparelhos circulatorio e respiratorio
+R10,Dor abdominal e pelvica
+R11,Nausea e vomitos
+R12,Pirose
+R13,Disfagia
+R14,Flatulencia e afeccoes correlatas
+R15,Incontinencia fecal
+R16,Hepatomegalia e esplenomegalia nao classificadas em outra parte
+R17,Ictericia nao especificada
+R18,Ascite
+R19,Outros sintomas e sinais relativos ao aparelho digestivo e ao abdome
+R20,Transtornos da sensibilidade cutanea
+R21,Eritema e outras erupcoes cutaneas nao especificadas
+R22,Tumefacao massa e nodulo localizados da pele e do tecido subcutaneo
+R23,Outras alteracoes cutaneas
+R25,Movimentos involuntarios anormais
+R26,Anormalidades da marcha e da mobilidade
+R27,Falta de coordenacao
+R29,Outros sintomas e sinais relativos aos sistemas nervoso e osteomuscular
+R30,Dor associada a miccao
+R31,Hematuria nao especificada
+R32,Incontinencia urinaria nao especificada
+R33,Retencao urinaria
+R34,Anuria e oliguria
+R35,Poliuria
+R36,Secrecao uretral
+R39,Outros sintomas e sinais relativos ao aparelho urinario
+R40,Sonolencia estupor e coma
+R41,Outros sintomas e sinais relativos a funcao cognitiva e a consciencia
+R42,Tontura e instabilidade
+R43,Disturbios do olfato e do paladar
+R44,Outros sintomas e sinais relativos as sensacoes e as percepcoes gerais
+R45,Sintomas e sinais relativos ao estado emocional
+R46,Sintomas e sinais relativos a aparencia e ao comportamento
+R47,Disturbios da fala nao classificados em outra parte
+R48,Dislexia e outras disfuncoes simbolicas nao classificadas em outra parte
+R49,Disturbios da voz
+R50,Febre de origem desconhecida
+R51,Cefaleia
+R52,Dor nao classificada em outra parte
+R53,Mal estar e fadiga
+R54,Senilidade
+R55,Sincope e colapso
+R56,Convulsoes nao classificadas em outra parte
+R57,Choque nao classificado em outra parte
+R58,Hemorragia nao classificada em outra parte
+R59,Aumento de volume dos ganglios linfaticos
+R60,Edema nao classificado em outra parte
+R61,Hiperidrose
+R62,Retardo do desenvolvimento fisiologico normal
+R63,Sintomas e sinais relativos a ingestao de alimentos e liquidos
+R64,Caquexia
+R68,Outros sintomas e sinais gerais
+R69,Causas desconhecidas e nao especificadas de morbidade
+R70,Velocidade de hemossedimentacao elevada e outras anormalidades da viscosidade plasmatica
+R71,Anormalidade das hemacias
+R72,Anormalidades dos leucocitos nao classificadas em outra parte
+R73,Aumento da glicemia
+R74,Niveis anormais de enzimas sericas
+R75,Evidencia laboratorial do virus da imunodeficiencia humana
+R76,Outros achados imunologicos anormais no soro
+R77,Outras anormalidades das proteinas plasmaticas
+R78,Presenca de drogas e outras substancias normalmente nao encontradas no sangue
+R79,Outros achados anormais de exames quimicos do sangue
+R80,Proteinuria isolada
+R81,Glicosuria
+R82,Outros achados anormais na urina
+R83,Achados anormais no liquido cefalorraquidiano
+R84,Achados anormais de material proveniente dos orgaos respiratorios e do torax
+R85,Achados anormais de material proveniente dos orgaos digestivos e da cavidade abdominal
+R86,Achados anormais de material proveniente dos orgaos genitais masculinos
+R87,Achados anormais de material proveniente dos orgaos genitais femininos
+R89,Achados anormais de material proveniente de outros orgaos aparelhos e tecidos
+R90,Achados anormais de exames para diagnostico por imagem do SNC
+R91,Achados anormais de exames para diagnostico por imagem do pulmao
+R92,Achados anormais de exames para diagnostico por imagem da mama
+R93,Achados anormais de exames para diagnostico por imagem de outras estruturas do corpo
+R94,Resultados anormais de estudos de funcao
+R95,Sindrome da morte subita na infancia
+R96,Outras mortes subitas de causa desconhecida
+R98,Morte sem assistencia
+R99,Outras causas mal definidas e as nao especificadas de mortalidade
+S00,Traumatismo superficial da cabeca
+S01,Ferimento da cabeca
+S02,Fratura do cranio e dos ossos da face
+S03,Luxacao entorse e distensao das articulacoes e dos ligamentos da cabeca
+S04,Traumatismo de nervos cranianos
+S05,Traumatismo do olho e da orbita ocular
+S06,Traumatismo intracraniano
+S07,Lesao por esmagamento da cabeca
+S08,Amputacao traumatica de parte da cabeca
+S09,Outros traumatismos da cabeca e os nao especificados
+S10,Traumatismo superficial do pescoco
+S11,Ferimento do pescoco
+S12,Fratura do pescoco
+S13,Luxacao entorse e distensao das articulacoes e dos ligamentos do pescoco
+S14,Traumatismo de nervos e da medula espinhal ao nivel cervical
+S15,Traumatismo de vasos sanguineos ao nivel do pescoco
+S16,Traumatismo de tendoes e de musculos do pescoco
+S17,Lesao por esmagamento do pescoco
+S18,Amputacao traumatica ao nivel do pescoco
+S19,Outros traumatismos do pescoco e os nao especificados
+S20,Traumatismo superficial do torax
+S21,Ferimento do torax
+S22,Fratura de costela esterno e coluna toracica
+S23,Luxacao entorse e distensao de articulacoes e dos ligamentos do torax
+S24,Traumatismo de nervos e da medula espinhal ao nivel toracico
+S25,Traumatismo de vasos sanguineos do torax
+S26,Traumatismo do coracao
+S27,Traumatismo de outros orgaos intratoracicos e dos nao especificados
+S28,Lesao por esmagamento do torax e amputacao traumatica de parte do torax
+S29,Outros traumatismos do torax e os nao especificados
+S30,Traumatismo superficial do abdome do dorso e da pelve
+S31,Ferimento do abdome do dorso e da pelve
+S32,Fratura da coluna lombar e da pelve
+S33,Luxacao entorse e distensao da coluna lombar e da pelve
+S34,Traumatismo dos nervos e da medula lombar ao nivel do abdome do dorso e da pelve
+S35,Traumatismo de vasos sanguineos ao nivel do abdome do dorso e da pelve
+S36,Traumatismo de orgaos intra-abdominais
+S37,Traumatismo de orgaos urinarios e pelvicos
+S38,Lesao por esmagamento e amputacao traumatica de parte do abdome dorso e pelve
+S39,Outros traumatismos do abdome dorso e pelve e os nao especificados
+S40,Traumatismo superficial do ombro e do braco
+S41,Ferimento do ombro e do braco
+S42,Fratura do ombro e do braco
+S43,Luxacao entorse e distensao das articulacoes e dos ligamentos da cintura escapular
+S44,Traumatismo de nervos ao nivel do ombro e do braco
+S45,Traumatismo de vasos sanguineos ao nivel do ombro e do braco
+S46,Traumatismo de tendao e musculo ao nivel do ombro e do braco
+S47,Lesao por esmagamento do ombro e do braco
+S48,Amputacao traumatica do ombro e do braco
+S49,Outros traumatismos do ombro e do braco e os nao especificados
+S50,Traumatismo superficial do antebraco
+S51,Ferimento do antebraco
+S52,Fratura do antebraco
+S53,Luxacao entorse e distensao das articulacoes e dos ligamentos do cotovelo
+S54,Traumatismo de nervos ao nivel do antebraco
+S55,Traumatismo de vasos sanguineos ao nivel do antebraco
+S56,Traumatismo de musculo e de tendao ao nivel do antebraco
+S57,Lesao por esmagamento do antebraco
+S58,Amputacao traumatica do antebraco
+S59,Outros traumatismos do antebraco e os nao especificados
+S60,Traumatismo superficial do punho e da mao
+S61,Ferimento do punho e da mao
+S62,Fratura ao nivel do punho e da mao
+S63,Luxacao entorse e distensao das articulacoes e dos ligamentos ao nivel do punho e da mao
+S64,Traumatismo de nervos ao nivel do punho e da mao
+S65,Traumatismo de vasos sanguineos ao nivel do punho e da mao
+S66,Traumatismo de musculo e tendao ao nivel do punho e da mao
+S67,Lesao por esmagamento do punho e da mao
+S68,Amputacao traumatica do punho e da mao
+S69,Outros traumatismos do punho e da mao e os nao especificados
+S70,Traumatismo superficial do quadril e da coxa
+S71,Ferimento do quadril e da coxa
+S72,Fratura do femur
+S73,Luxacao entorse e distensao da articulacao e dos ligamentos do quadril
+S75,Traumatismo de vasos sanguineos ao nivel do quadril e da coxa
+S76,Traumatismo de musculo e de tendao ao nivel do quadril e da coxa
+S77,Lesao por esmagamento do quadril e da coxa
+S78,Amputacao traumatica do quadril e da coxa
+S79,Outros traumatismos do quadril e da coxa e os nao especificados
+S80,Traumatismo superficial da perna
+S81,Ferimento da perna
+S82,Fratura da perna incluindo o tornozelo
+S83,Luxacao entorse e distensao das articulacoes e dos ligamentos do joelho
+S84,Traumatismo de nervos ao nivel da perna
+S85,Traumatismo de vasos sanguineos ao nivel da perna
+S86,Traumatismo de musculo e de tendao ao nivel da perna
+S87,Lesao por esmagamento da perna
+S88,Amputacao traumatica da perna
+S89,Outros traumatismos da perna e os nao especificados
+S90,Traumatismo superficial do tornozelo e do pe
+S91,Ferimento do tornozelo e do pe
+S92,Fratura do pe exceto do tornozelo
+S93,Luxacao entorse e distensao das articulacoes e dos ligamentos ao nivel do tornozelo e do pe
+S94,Traumatismo de nervos ao nivel do tornozelo e do pe
+S95,Traumatismo de vasos sanguineos ao nivel do tornozelo e do pe
+S96,Traumatismo de musculo e de tendao ao nivel do tornozelo e do pe
+S97,Lesao por esmagamento do tornozelo e do pe
+S98,Amputacao traumatica do tornozelo e do pe
+S99,Outros traumatismos do tornozelo e do pe e os nao especificados
+T00,Traumatismos superficiais envolvendo regioes multiplas do corpo
+T01,Ferimentos envolvendo regioes multiplas do corpo
+T02,Fraturas envolvendo regioes multiplas do corpo
+T03,Luxacoes entorses e distensoes envolvendo regioes multiplas do corpo
+T04,Lesoes por esmagamento envolvendo regioes multiplas do corpo
+T05,Amputacoes traumaticas envolvendo regioes multiplas do corpo
+T06,Outros traumatismos envolvendo regioes multiplas do corpo nao classificados em outra parte
+T07,Traumatismos multiplos nao especificados
+T08,Fratura da coluna nivel nao especificado
+T09,Outros traumatismos da coluna e do tronco nivel nao especificado
+T10,Fratura do membro superior nivel nao especificado
+T11,Outros traumatismos de membro superior nivel nao especificado
+T12,Fratura do membro inferior nivel nao especificado
+T13,Outros traumatismos de membro inferior nivel nao especificado
+T14,Traumatismo de regiao nao especificada do corpo
+T15,Corpo estranho na parte externa do olho
+T16,Corpo estranho no ouvido
+T17,Corpo estranho no trato respiratorio
+T18,Corpo estranho no aparelho digestivo
+T19,Corpo estranho no trato geniturinario
+T20,Queimadura e corrosao da cabeca e do pescoco
+T21,Queimadura e corrosao do tronco
+T22,Queimadura e corrosao do ombro e do membro superior exceto punho e mao
+T23,Queimadura e corrosao do punho e da mao
+T24,Queimadura e corrosao do quadril e do membro inferior exceto tornozelo e pe
+T25,Queimadura e corrosao do tornozelo e do pe
+T26,Queimadura e corrosao limitadas ao olho e seus anexos
+T27,Queimadura e corrosao do trato respiratorio
+T28,Queimadura e corrosao de outros orgaos internos
+T29,Queimaduras e corrosoes de regioes multiplas do corpo
+T30,Queimadura e corrosao de regiao nao especificada do corpo
+T31,Queimaduras classificadas segundo a extensao da superficie corporal atingida
+T32,Corrosoes classificadas segundo a extensao da superficie corporal atingida
+T33,Geladura superficial
+T34,Geladura com necrose de tecidos
+T35,Geladura de regioes multiplas do corpo e de regioes nao especificadas
+T36,Intoxicacao por antibioticos sistemicos
+T37,Intoxicacao por outros antiinfecciosos e antiparasitarios sistemicos
+T38,Intoxicacao por hormonios e seus substitutos e antagonistas sinteticos
+T39,Intoxicacao por analgesicos nao-opioides antipireticos e anti-reumaticos
+T40,Intoxicacao por narcoticos e psicodislepticos
+T41,Intoxicacao por anestesicos e gases terapeuticos
+T42,Intoxicacao por antiepilepticos sedativo-hipnoticos e antiparkinsonianos
+T43,Intoxicacao por drogas psicotropicas nao classificadas em outra parte
+T44,Intoxicacao por drogas que afetam o sistema nervoso autonomo
+T45,Intoxicacao por substancias de acao essencialmente sistemica e hematologica
+T46,Intoxicacao por substancias que atuam sobre o aparelho cardiovascular
+T47,Intoxicacao por substancias de acao sobre o aparelho gastrointestinal
+T48,Intoxicacao por substancias de acao sobre musculos lisos e esqueleticos e sobre o aparelho respiratorio
+T49,Intoxicacao por substancias de uso topico que atuam sobre a pele e as mucosas
+T50,Intoxicacao por diureticos e outras drogas e substancias nao especificadas
+T51,Efeito toxico do alcool
+T52,Efeito toxico de solventes organicos
+T53,Efeito toxico dos derivados halogenados de hidrocarbonetos alifaticos e aromaticos
+T54,Efeito toxico de substancias corrosivas
+T55,Efeito toxico de saboes detergentes e produtos de limpeza
+T56,Efeito toxico de metais
+T57,Efeito toxico de outras substancias inorganicas
+T58,Efeito toxico de monoxido de carbono
+T59,Efeito toxico de outros gases fumacas e vapores
+T60,Efeito toxico de pesticidas
+T61,Efeito toxico de substancias nocivas ingeridas como alimento de frutos do mar
+T62,Efeito toxico de outras substancias nocivas ingeridas como alimento
+T63,Efeito toxico de contato com animais venenosos
+T64,Efeito toxico de aflatoxina e outras micotoxinas contaminantes de alimentos
+T65,Efeito toxico de outras substancias e das nao especificadas
+T66,Efeitos nao especificados de radiacao
+T67,Efeitos do calor e da luz
+T68,Hipotermia
+T69,Outros efeitos da reducao de temperatura
+T70,Efeitos da pressao atmosferica e da pressao da agua
+T71,Asfixia
+T73,Efeitos de outras privacoes
+T74,Sindromes de maus tratos
+T75,Efeitos de outras causas externas
+T78,Efeitos adversos nao classificados em outra parte
+T79,Algumas complicacoes precoces de traumatismos nao classificadas em outra parte
+T80,Complicacoes consequentes a infusao transfusao e injecao terapeutica
+T81,Complicacoes de procedimentos nao classificadas em outra parte
+T82,Complicacoes de dispositivos proteses e implantes cardiacos e vasculares
+T83,Complicacoes de dispositivos proteses e implantes geniturinarios internos
+T84,Complicacoes de dispositivos proteses e implantes ortopedicos internos
+T85,Complicacoes de outros dispositivos proteses e implantes internos
+T86,Falha e rejeicao de orgaos e tecidos transplantados
+T87,Complicacoes de reinsercao e amputacao
+T88,Outras complicacoes de cuidados medicos e cirurgicos nao classificadas em outra parte
+T90,Sequelas de traumatismos da cabeca
+T91,Sequelas de traumatismos do pescoco e do tronco
+T92,Sequelas de traumatismos do membro superior
+T93,Sequelas de traumatismos do membro inferior
+T94,Sequelas de traumatismos envolvendo regioes multiplas e as nao especificadas do corpo
+T95,Sequelas de queimaduras corrosoes e geladuras
+T96,Sequelas de intoxicacao por drogas medicamentos e substancias biologicas
+T97,Sequelas de efeitos toxicos de substancias de origem predominantemente nao-medicinal
+T98,Sequelas de outros efeitos de causas externas e dos nao especificados
+V01,Pedestre traumatizado em colisao com um veiculo a pedal
+V02,Pedestre traumatizado em colisao com veiculo a motor de duas ou tres rodas
+V03,Pedestre traumatizado em colisao com automovel pick-up ou caminhonete
+V04,Pedestre traumatizado em colisao com veiculo de transporte pesado ou onibus
+V05,Pedestre traumatizado em colisao com trem ou veiculo ferroviario
+V06,Pedestre traumatizado em colisao com outros veiculos nao-motorizados
+V09,Pedestre traumatizado em outros acidentes de transporte e em acidentes nao especificados
+V10,Ciclista traumatizado em colisao com pedestre ou animal
+V11,Ciclista traumatizado em colisao com outro veiculo a pedal
+V12,Ciclista traumatizado em colisao com veiculo a motor de duas ou tres rodas
+V13,Ciclista traumatizado em colisao com automovel pick-up ou caminhonete
+V14,Ciclista traumatizado em colisao com veiculo de transporte pesado ou onibus
+V15,Ciclista traumatizado em colisao com trem ou veiculo ferroviario
+V17,Ciclista traumatizado em colisao com objeto fixo ou parado
+V18,Ciclista traumatizado em acidente de transporte sem colisao
+V19,Ciclista traumatizado em outros acidentes de transporte e nos nao especificados
+V20,Motociclista traumatizado em colisao com pedestre ou animal
+V21,Motociclista traumatizado em colisao com veiculo a pedal
+V22,Motociclista traumatizado em colisao com veiculo a motor de duas ou tres rodas
+V23,Motociclista traumatizado em colisao com automovel pick-up ou caminhonete
+V24,Motociclista traumatizado em colisao com veiculo de transporte pesado ou onibus
+V25,Motociclista traumatizado em colisao com trem ou veiculo ferroviario
+V26,Motociclista traumatizado em colisao com outros veiculos nao-motorizados
+V27,Motociclista traumatizado em colisao com objeto fixo ou parado
+V28,Motociclista traumatizado em acidente de transporte sem colisao
+V29,Motociclista traumatizado em outros acidentes de transporte e nos nao especificados
+V30,Ocupante de triciclo motorizado traumatizado em colisao com pedestre ou animal
+V32,Ocupante de triciclo motorizado traumatizado em colisao com veiculo a motor de duas ou tres rodas
+V38,Ocupante de triciclo motorizado traumatizado em acidente de transporte sem colisao
+V39,Ocupante de triciclo motorizado traumatizado em outros acidentes de transporte
+V40,Ocupante de automovel traumatizado em colisao com pedestre ou animal
+V41,Ocupante de automovel traumatizado em colisao com veiculo a pedal
+V42,Ocupante de automovel traumatizado em colisao com outro veiculo a motor de duas ou tres rodas
+V43,Ocupante de automovel traumatizado em colisao com automovel pick-up ou caminhonete
+V44,Ocupante de automovel traumatizado em colisao com veiculo de transporte pesado ou onibus
+V47,Ocupante de automovel traumatizado em colisao com objeto fixo ou parado
+V48,Ocupante de automovel traumatizado em acidente de transporte sem colisao
+V49,Ocupante de automovel traumatizado em outros acidentes de transporte e nos nao especificados
+V54,Ocupante de caminhonete traumatizado em colisao com veiculo de transporte pesado ou onibus
+V56,Ocupante de caminhonete traumatizado em colisao com outros veiculos nao-motorizados
+V58,Ocupante de caminhonete traumatizado em acidente de transporte sem colisao
+V59,Ocupante de caminhonete traumatizado em outros acidentes de transporte e nos nao especificados
+V60,Ocupante de veiculo de transporte pesado traumatizado em colisao com pedestre ou animal
+V61,Ocupante de veiculo de transporte pesado traumatizado em colisao com veiculo a pedal
+V63,Ocupante de veiculo de transporte pesado traumatizado em colisao com automovel pick-up ou caminhonete
+V64,Ocupante de veiculo de transporte pesado traumatizado em colisao com veiculo de transporte pesado ou onibus
+V67,Ocupante de veiculo de transporte pesado traumatizado em colisao com objeto fixo ou parado
+V68,Ocupante de veiculo de transporte pesado traumatizado em acidente de transporte sem colisao
+V69,Ocupante de veiculo de transporte pesado traumatizado em outros acidentes de transporte
+V72,Ocupante de onibus traumatizado em colisao com veiculo a motor de duas ou tres rodas
+V73,Ocupante de onibus traumatizado em colisao com automovel pick-up ou caminhonete
+V74,Ocupante de onibus traumatizado em colisao com veiculo de transporte pesado ou onibus
+V77,Ocupante de onibus traumatizado em colisao com objeto fixo ou parado
+V78,Ocupante de onibus traumatizado em acidente de transporte sem colisao
+V79,Ocupante de onibus traumatizado em outros acidentes de transporte e nos nao especificados
+V80,Pessoa montada em animal ou ocupante de veiculo a tracao animal traumatizado em acidente de transporte
+V81,Ocupante de trem ou veiculo ferroviario traumatizado em acidente de transporte
+V82,Ocupante de bonde traumatizado em acidente de transporte
+V83,Ocupante de veiculo especial a motor usado em atividades industriais traumatizado em acidente de transporte
+V84,Ocupante de veiculo especial a motor de uso agricola traumatizado em acidente de transporte
+V85,Ocupante de veiculo a motor especial de construcoes traumatizado em acidente de transporte
+V86,Ocupante de veiculo especial para qualquer terreno ou veiculo a motor projetado para uso fora de estrada
+V87,Acidente de transito de tipo especificado mas sendo desconhecido o modo de transporte da vitima
+V88,Acidente nao-de-transito de tipo especificado mas sendo desconhecido o modo de transporte da vitima
+V89,Acidente com veiculo a motor ou nao-motorizado tipo de veiculo nao especificado
+V90,Acidente com embarcacao causando afogamento e submersao
+V91,Acidente com embarcacao causando outros tipos de traumatismo
+V92,Afogamento e submersao relacionados com transporte por agua sem acidente com a embarcacao
+V93,Acidente a bordo de embarcacao sem acidente da embarcacao nao causando afogamento ou submersao
+V94,Outros acidentes de transporte por agua e os nao especificados
+V95,Acidente de aeronave a motor causando traumatismo ao ocupante
+V96,Acidente de aeronave sem motor causando traumatismo ao ocupante
+V97,Outros acidentes de transporte aereo especificados
+V98,Outros acidentes de transporte especificados
+V99,Acidente de transporte nao especificado
+W00,Queda no mesmo nivel envolvendo gelo e neve
+W01,Queda no mesmo nivel por escorregao tropeco ou passo em falso
+W02,Queda envolvendo patins de rodas ou para gelo esquis e prancha de rodas
+W03,Outras quedas no mesmo nivel por colisao com ou empurrao por outra pessoa
+W04,Queda enquanto era carregado ou apoiado por outras pessoas
+W05,Queda envolvendo cadeira de rodas
+W06,Queda de um leito
+W07,Queda de uma cadeira
+W08,Queda de outro tipo de mobilia
+W09,Queda envolvendo equipamento de playground
+W10,Queda em ou de escadas ou degraus
+W11,Queda em ou de escadas de mao
+W12,Queda em ou de um andaime
+W13,Queda de ou para fora de edificios ou outras estruturas
+W14,Queda de arvore
+W15,Queda de penhasco
+W16,Mergulho ou pulo na agua causando outro traumatismo que nao afogamento ou submersao
+W17,Outras quedas de um nivel a outro
+W18,Outras quedas no mesmo nivel
+W19,Queda sem especificacao
+W20,Impacto causado por objeto lancado arremessado ou em queda
+W21,Impacto acidental ativo ou passivo causado por equipamento esportivo
+W22,Impacto acidental ativo ou passivo causado por outros objetos
+W23,Apertado colhido comprimido ou esmagado dentro de ou entre objetos
+W24,Contato com dispositivos de elevacao e de transmissao nao classificados em outra parte
+W25,Contato com vidro cortante
+W26,Contato com faca espada e punhal
+W27,Contato com ferramentas manuais sem motor
+W28,Contato com segadeira motorizada para cortar ou aparar a grama
+W29,Contato com outros utensilios manuais e aparelhos domesticos equipados com motor
+W30,Contato com maquinaria agricola
+W31,Contato com outras maquinas e com as nao especificadas
+W32,Projétil de revolver
+W33,Rifle espingarda e armas de fogo de maior tamanho
+W34,Projeteis de outras armas de fogo e das nao especificadas
+W35,Explosao e ruptura de caldeira
+W36,Explosao e ruptura de cilindro de gas
+W37,Explosao e ruptura de pneumatico de bicicleta pressurizado mangueira e outros
+W38,Explosao e ruptura de outros aparelhos pressurizados especificados
+W39,Queima de fogos de artificio
+W40,Explosao de outros materiais
+W41,Exposicao a um jato de alta pressao
+W42,Exposicao ao ruido
+W43,Exposicao a vibracoes
+W44,Penetracao de corpo estranho no ou atraves de olho ou orificio natural
+W45,Penetracao de corpo ou objeto estranho atraves da pele
+W49,Exposicao a outras forcas mecanicas inanimadas e as nao especificadas
+W50,Golpe pancada pontape mordedura ou escoriacao infligidos por outra pessoa
+W51,Colisao entre duas pessoas
+W52,Esmagado empurrado ou pisoteado por multidao ou debandada em massa de pessoas
+W53,Mordedura de rato
+W54,Mordedura ou golpe provocado por cao
+W55,Mordedura ou golpe provocado por outros animais mamiferos
+W56,Contato com animais marinhos
+W57,Mordedura ou picada de inseto e de outros artropodes nao-venenosos
+W58,Mordedura ou golpe provocado por crocodilo ou jacare
+W59,Mordedura ou esmagamento provocado por outros repteis
+W60,Contato com espinhos de plantas ou com folhas aguçadas
+W64,Exposicao a outras forcas mecanicas animadas e as nao especificadas
+W65,Afogamento e submersao durante banho em banheira
+W66,Afogamento e submersao consequente a queda dentro de uma banheira
+W67,Afogamento e submersao em piscina
+W68,Afogamento e submersao consequente a queda dentro de uma piscina
+W69,Afogamento e submersao em aguas naturais
+W70,Afogamento e submersao consequentes a queda dentro de aguas naturais
+W73,Outros afogamentos e submersoes especificados
+W74,Afogamento e submersao nao especificados
+W75,Sufocacao e estrangulamento acidental na cama
+W76,Outro enforcamento e estrangulamento acidental
+W77,Risco a respiracao devido a desmoronamento queda de terra e de outras substancias
+W78,Inalacao do conteudo gastrico
+W79,Inalacao e ingestao de alimento causando obstrucao do trato respiratorio
+W80,Inalacao e ingestao de outros objetos causando obstrucao do trato respiratorio
+W81,Confinado ou aprisionado em um ambiente pobre em oxigenio
+W83,Outras obstrucoes especificadas da respiracao
+W84,Obstrucao nao especificada da respiracao
+W85,Exposicao a linhas de transmissao de corrente eletrica
+W86,Exposicao a outra corrente eletrica especificada
+W87,Exposicao a corrente eletrica nao especificada
+W88,Exposicao a radiacao ionizante
+W89,Exposicao a fontes luminosas artificiais visiveis e a luz ultravioleta
+W90,Exposicao a outros tipos de radiacao nao-ionizante
+W91,Exposicao a tipo nao especificado de radiacao
+W92,Exposicao a calor excessivo de origem artificial
+W93,Exposicao a frio excessivo de origem artificial
+W94,Exposicao a alta e baixa pressao atmosferica e variacao de pressao
+W99,Exposicao a outros fatores ambientais artificiais e aos nao especificados
+X00,Exposicao a fogo nao-controlado em edificio ou outro tipo de construcao
+X01,Exposicao a fogo nao-controlado fora de um edificio ou de outro tipo de construcao
+X02,Exposicao a fogo controlado em edificio ou outro tipo de construcao
+X03,Exposicao a fogo controlado fora de um edificio ou de outro tipo de construcao
+X04,Exposicao a ignicao de material altamente inflamavel
+X05,Exposicao a ignicao ou fusao de roupa de dormir
+X06,Exposicao a ignicao ou fusao de outros tipos de roupa ou de acessorios
+X08,Exposicao a outro tipo de fumaca fogo ou chamas especificados
+X09,Exposicao a tipo nao especificado de fumaca fogo ou chamas
+X10,Contato com bebidas alimentos gordura e oleo de cozinha quentes
+X11,Contato com agua corrente quente de torneira
+X12,Contato com outros liquidos quentes
+X13,Contato com vapor de agua e com vapores quentes
+X14,Contato com ar e gases quentes
+X15,Contato com aparelhos domesticos quentes
+X16,Contato com aquecedores radiadores e tubulacao quentes
+X17,Contato com motores maquinarias e ferramentas quentes
+X18,Contato com outros metais quentes
+X19,Contato com outras fontes de calor e com substancias quentes nao especificadas
+X20,Contato com serpentes e lagartos venenosos
+X21,Contato com aranhas venenosas
+X22,Contato com escorpioes
+X23,Contato com abelhas vespas e vespoes
+X24,Contato com centopeia e miriapode venenosa tropical
+X25,Contato com outros artropodes venenosos
+X26,Contato com animais e plantas marinhos venenosos
+X27,Contato com outros animais venenosos especificados
+X28,Contato com outras plantas venenosas especificadas
+X29,Contato com animais ou plantas venenosos sem especificacao
+X30,Exposicao a calor natural excessivo
+X31,Exposicao a frio natural excessivo
+X32,Exposicao a raios solares
+X33,Vitima de raio
+X34,Vitima de terremoto
+X35,Vitima de erupcao vulcanica
+X36,Vitima de avalanche deslizamento de terra e outros movimentos da superficie terrestre
+X37,Vitima de tempestade cataclismica
+X38,Vitima de inundacao
+X39,Exposicao a outras forcas da natureza e as nao especificadas
+X40,Envenenamento acidental por e exposicao a analgesicos antipireticos e anti-reumaticos
+X41,Envenenamento acidental por e exposicao a antiepilepticos sedativo-hipnoticos antiparkinsonianos e psicotropicos
+X42,Envenenamento acidental por e exposicao a narcoticos e psicodislepticos
+X43,Envenenamento acidental por e exposicao a outras substancias farmacologicas de acao sobre o SNA
+X44,Envenenamento acidental por e exposicao a outras drogas medicamentos e substancias biologicas
+X45,Envenenamento acidental por e exposicao ao alcool
+X46,Envenenamento acidental por e exposicao a solventes organicos e hidrocarbonetos halogenados
+X47,Envenenamento acidental por e exposicao a outros gases e vapores
+X48,Envenenamento acidental por e exposicao a pesticidas
+X49,Envenenamento acidental por e exposicao a outras substancias quimicas nocivas
+X50,Excesso de exercicios e movimentos vigorosos ou repetitivos
+X51,Viagem e movimento
+X52,Estadia prolongada em ambiente com baixa gravidade
+X53,Falta de alimentos
+X54,Falta de agua
+X57,Privacao nao especificada
+X58,Exposicao a outros fatores especificados
+X59,Exposicao a fatores nao especificados
+X60,Auto-intoxicacao intencional por analgesicos antipireticos e anti-reumaticos
+X61,Auto-intoxicacao intencional por drogas antiepilepticas sedativas hipnoticas e psicotropicas
+X62,Auto-intoxicacao intencional por narcoticos e psicodislepticos
+X63,Auto-intoxicacao intencional por outras substancias farmacologicas de acao sobre o SNA
+X64,Auto-intoxicacao intencional por outras drogas medicamentos e substancias biologicas
+X65,Auto-intoxicacao intencional por alcool
+X66,Auto-intoxicacao intencional por solventes organicos hidrocarbonetos halogenados e seus vapores
+X67,Auto-intoxicacao intencional por outros gases e vapores
+X68,Auto-intoxicacao intencional por pesticidas
+X69,Auto-intoxicacao intencional por outras substancias quimicas e as nao especificadas
+X70,Lesao autoprovocada intencionalmente por enforcamento estrangulamento e sufocacao
+X71,Lesao autoprovocada intencionalmente por afogamento e submersao
+X72,Lesao autoprovocada intencionalmente por arma de fogo de mao
+X73,Lesao autoprovocada intencionalmente por espingarda carabina e arma de fogo de maior calibre
+X74,Lesao autoprovocada intencionalmente por outras armas de fogo e as nao especificadas
+X75,Lesao autoprovocada intencionalmente por dispositivos explosivos
+X76,Lesao autoprovocada intencionalmente por fumaca fogo e chamas
+X77,Lesao autoprovocada intencionalmente por vapor de agua gases e objetos quentes
+X78,Lesao autoprovocada intencionalmente por objeto cortante ou penetrante
+X79,Lesao autoprovocada intencionalmente por objeto contundente
+X80,Lesao autoprovocada intencionalmente por precipitacao de um lugar elevado
+X81,Lesao autoprovocada intencionalmente por precipitacao ou permanencia diante de objeto em movimento
+X82,Lesao autoprovocada intencionalmente por impacto de veiculo a motor
+X83,Lesao autoprovocada intencionalmente por outros meios especificados
+X84,Lesao autoprovocada intencionalmente por meios nao especificados
+X85,Agressao por meio de drogas medicamentos e substancias biologicas
+X86,Agressao por meio de substancias corrosivas
+X87,Agressao por pesticidas
+X88,Agressao por meio de gases e vapores
+X89,Agressao por meio de outros produtos quimicos e substancias nocivas especificadas
+X90,Agressao por meio de produtos quimicos e substancias nocivas nao especificados
+X91,Agressao por meio de enforcamento estrangulamento e sufocacao
+X92,Agressao por meio de afogamento e submersao
+X93,Agressao por meio de disparo de arma de fogo de mao
+X94,Agressao por meio de disparo de espingarda carabina ou arma de fogo de maior calibre
+X95,Agressao por meio de disparo de outra arma de fogo ou de arma nao especificada
+X96,Agressao por meio de material explosivo
+X97,Agressao por meio de fumaca fogo e chamas
+X98,Agressao por meio de vapor de agua gases e objetos quentes
+X99,Agressao por meio de objeto cortante ou penetrante
+Y00,Agressao por meio de objeto contundente
+Y01,Agressao por meio de projecao de um lugar elevado
+Y02,Agressao por meio de projecao ou colocacao da vitima diante de um objeto em movimento
+Y03,Agressao por meio de impacto de um veiculo a motor
+Y04,Agressao por meio de forca corporal
+Y05,Agressao sexual por meio de forca fisica
+Y06,Negligencia e abandono
+Y07,Outras sindromes de maus tratos
+Y08,Agressao por outros meios especificados
+Y09,Agressao por meios nao especificados
+Y10,Envenenamento por e exposicao a analgesicos antipireticos e anti-reumaticos intencao nao determinada
+Y11,Envenenamento por e exposicao a antiepilepticos sedativo-hipnoticos e psicotropicos intencao nao determinada
+Y12,Envenenamento por e exposicao a narcoticos e psicodislepticos intencao nao determinada
+Y13,Envenenamento por e exposicao a outras substancias farmacologicas de acao sobre o SNA intencao nao determinada
+Y14,Envenenamento por e exposicao a outras drogas medicamentos e substancias biologicas intencao nao determinada
+Y15,Envenenamento por e exposicao ao alcool intencao nao determinada
+Y16,Envenenamento por e exposicao a solventes organicos e hidrocarbonetos halogenados intencao nao determinada
+Y17,Envenenamento por e exposicao a outros gases e vapores intencao nao determinada
+Y18,Envenenamento por e exposicao a pesticidas intencao nao determinada
+Y19,Envenenamento por e exposicao a outras substancias quimicas e as nao especificadas intencao nao determinada
+Y20,Enforcamento estrangulamento e sufocacao intencao nao determinada
+Y21,Afogamento e submersao intencao nao determinada
+Y22,Disparo de pistola intencao nao determinada
+Y23,Disparo de fuzil espingarda e arma longa intencao nao determinada
+Y24,Disparo de outra arma de fogo e de arma de fogo nao especificada intencao nao determinada
+Y25,Contato com material explosivo intencao nao determinada
+Y26,Exposicao a fumaca fogo e chamas intencao nao determinada
+Y27,Contato com vapor de agua gases ou objetos quentes intencao nao determinada
+Y28,Contato com objeto cortante ou penetrante intencao nao determinada
+Y29,Contato com objeto contundente intencao nao determinada
+Y30,Queda pulo ou empurrao de um lugar elevado intencao nao determinada
+Y31,Queda pulo ou empurrao diante de um objeto em movimento intencao nao determinada
+Y32,Impacto de um veiculo a motor intencao nao determinada
+Y33,Outros fatos ou eventos especificados intencao nao determinada
+Y34,Fatos ou eventos nao especificados intencao nao determinada
+Y35,Intervencao legal
+Y36,Operacoes de guerra
+Y40,Efeitos adversos de antibioticos sistemicos
+Y41,Efeitos adversos de antiinfecciosos e antiparasitarios sistemicos
+Y42,Efeitos adversos de hormonios e seus substitutos sinteticos e antagonistas
+Y43,Efeitos adversos de substancias de acao essencialmente sistemica
+Y44,Efeitos adversos de substancias que atuam sobre os constituintes do sangue
+Y45,Efeitos adversos de substancias analgesicas antipireticas e antiinflamatorias
+Y46,Efeitos adversos de drogas antiepilepticas e antiparkinsonianas
+Y47,Efeitos adversos de sedativos hipnoticos e tranquilizantes
+Y48,Efeitos adversos de anestesicos e gases terapeuticos
+Y49,Efeitos adversos de substancias psicotropicas nao classificadas em outra parte
+Y50,Efeitos adversos de estimulantes do sistema nervoso central
+Y51,Efeitos adversos de substancias que atuam sobre o SNA
+Y52,Efeitos adversos de substancias que atuam sobre o aparelho cardiovascular
+Y53,Efeitos adversos de substancias que atuam sobre o aparelho gastrointestinal
+Y54,Efeitos adversos de substancias que atuam sobre o metabolismo da agua sais minerais e acido urico
+Y55,Efeitos adversos de substancias que atuam sobre musculos lisos e esqueleticos e sobre o aparelho respiratorio
+Y56,Efeitos adversos de substancias de uso topico que atuam sobre a pele mucosas e tecidos
+Y57,Efeitos adversos de outras drogas e medicamentos e das nao especificadas
+Y58,Efeitos adversos de vacinas bacterianas
+Y59,Efeitos adversos de outras vacinas e substancias biologicas e as nao especificadas
+Y60,Corte perfuracao hemorragia ou hematoma acidentais durante a prestacao de cuidados medicos ou cirurgicos
+Y61,Objeto estranho deixado acidentalmente no corpo durante a prestacao de cuidados medicos ou cirurgicos
+Y62,Assepsia insuficiente durante a prestacao de cuidados medicos e cirurgicos
+Y63,Dosagem incorreta durante a prestacao de cuidados medicos e cirurgicos
+Y64,Medicamentos ou substancias biologicas contaminados administrados durante a prestacao de cuidados
+Y65,Outros acidentes durante a prestacao de cuidados medicos e cirurgicos
+Y66,Nao administracao de cuidado medico e cirurgico
+Y69,Acidente nao especificado durante a prestacao de cuidado medico e cirurgico
+Y70,Dispositivos de anestesiologia associados a incidentes adversos
+Y71,Dispositivos cardiovasculares associados a incidentes adversos
+Y72,Dispositivos otorrinolaringologicos associados a incidentes adversos
+Y73,Dispositivos de gastroenterologia e de urologia associados a incidentes adversos
+Y74,Dispositivos gerais de uso hospitalar e pessoal associados a incidentes adversos
+Y75,Dispositivos neurologicos associados a incidentes adversos
+Y76,Dispositivos de obstetricia e de ginecologia associados a incidentes adversos
+Y77,Dispositivos de oftalmologia associados a incidentes adversos
+Y78,Dispositivos de radiologia associados a incidentes adversos
+Y79,Dispositivos ortopedicos associados a incidentes adversos
+Y80,Dispositivos de medicina fisica associados a incidentes adversos
+Y81,Dispositivos de cirurgia geral e plastica associados a incidentes adversos
+Y82,Outros dispositivos associados a incidentes adversos e os nao especificados
+Y83,Reacao anormal em paciente ou complicacao tardia causadas por intervencao cirurgica sem mencao de acidente
+Y84,Reacao anormal em paciente ou complicacao tardia causadas por outros procedimentos medicos
+Y85,Sequelas de acidentes de transporte
+Y86,Sequelas de outros acidentes
+Y87,Sequelas de uma lesao autoprovocada intencionalmente de agressao ou de fato cuja intencao e indeterminada
+Y88,Sequelas com cuidados medicos e cirurgicos como causa externa
+Y89,Sequelas de outras causas externas
+Y90,Evidencia de alcoolismo determinada por nivel de intoxicacao pelo alcool no sangue
+Y91,Evidencia de alcoolismo determinada pelo nivel de intoxicacao
+Y95,Circunstancia relativa a condicoes nosocomiais
+Y96,Circunstancia relativa a condicoes de trabalho
+Y97,Circunstancia relativa a condicoes de poluicao ambiental
+Y98,Circunstancia relativa a condicoes do modo de vida
+Z00,Exame geral e investigacao de pessoas sem queixas ou diagnostico relatado
+Z01,Outros exames e investigacoes especiais de pessoas sem queixa ou diagnostico relatado
+Z02,Exame e encontro para fins administrativos
+Z03,Observacao e avaliacao medica por doencas e afeccoes suspeitas
+Z04,Exame e observacao por outras razoes
+Z08,Exame de seguimento apos tratamento por neoplasia maligna
+Z09,Exame de seguimento apos tratamento de outras afeccoes que nao neoplasias malignas
+Z10,Exame geral de rotina de subpopulacao definida
+Z11,Exame especial de rastreamento de doencas infecciosas e parasitarias
+Z12,Exame especial de rastreamento de neoplasias
+Z13,Exame especial de rastreamento de outras doencas e transtornos
+Z20,Contato com e exposicao a doencas transmissiveis
+Z21,Estado de infeccao assintomatica pelo virus da imunodeficiencia humana
+Z22,Portador de doenca infecciosa
+Z23,Necessidade de imunizacao contra doenca bacteriana unica
+Z24,Necessidade de imunizacao contra certas doencas virais unicas
+Z25,Necessidade de imunizacao contra outras doencas virais unicas
+Z26,Necessidade de imunizacao contra outras doencas infecciosas unicas
+Z27,Necessidade de imunizacao associada contra combinacoes de doencas infecciosas
+Z28,Imunizacao nao realizada
+Z29,Necessidade de outras medidas profilaticas
+Z30,Anticoncecao
+Z31,Medidas de procriacao
+Z32,Exame e teste de gravidez
+Z33,Gravidez como achado casual
+Z34,Supervisao de gravidez normal
+Z35,Supervisao de gravidez de alto risco
+Z36,Rastreamento pre-natal
+Z37,Resultado do parto
+Z38,Nascidos vivos segundo o local de nascimento
+Z39,Assistencia e exame pos-natal
+Z40,Cirurgia profilatica
+Z41,Procedimentos para propositos que nao os de remediar o estado de saude
+Z42,Seguimento envolvendo cirurgia plastica
+Z43,Atencao a traqueostomia e outras aberturas artificiais
+Z44,Colocacao e ajustamento de aparelhos de protese externa
+Z45,Ajustamento e manuseio de dispositivo implantado
+Z46,Colocacao e ajustamento de outros aparelhos
+Z47,Outros cuidados de seguimento ortopedico
+Z48,Outros cuidados de seguimento cirurgicos
+Z49,Cuidados envolvendo dialise
+Z50,Cuidados envolvendo o uso de procedimentos de reabilitacao
+Z51,Outros cuidados medicos
+Z52,Doadores de orgaos e tecidos
+Z53,Pessoas em contato com servicos de saude para procedimentos especificos nao realizados
+Z54,Convalescenca
+Z55,Problemas relacionados com a educacao e com a alfabetizacao
+Z56,Problemas relacionados com o emprego e com o desemprego
+Z57,Exposicao ocupacional a fatores de risco
+Z58,Problemas relacionados com o ambiente fisico
+Z59,Problemas relacionados com a habitacao e com as condicoes economicas
+Z60,Problemas relacionados com o meio social
+Z61,Problemas relacionados com eventos negativos de vida na infancia
+Z62,Outros problemas relacionados com a educacao da crianca
+Z63,Outros problemas relacionados com o grupo primario de apoio inclusive com a situacao familiar
+Z64,Problemas relacionados com algumas circunstancias psicossociais
+Z65,Problemas relacionados com outras circunstancias psicossociais
+Z70,Aconselhamento relativo a atitudes e comportamento em materia de sexualidade
+Z71,Pessoas em contato com os servicos de saude para outros aconselhamentos e conselhos medicos
+Z72,Problemas relacionados com o estilo de vida
+Z73,Problemas relacionados com a dificuldade de organizacao do modo de vida
+Z74,Problemas relacionados com a dependencia de uma pessoa que oferece cuidados de saude
+Z75,Problemas relacionados com as facilidades de cuidados medicos e de outros cuidados de saude
+Z76,Pessoas em contato com os servicos de saude em outras circunstancias
+Z80,Historia familiar de neoplasia maligna
+Z81,Historia familiar de transtornos mentais e comportamentais
+Z82,Historia familiar de certas incapacidades e doencas cronicas
+Z83,Historia familiar de outros transtornos especificos
+Z84,Historia familiar de outras afeccoes
+Z85,Historia pessoal de neoplasia maligna
+Z86,Historia pessoal de algumas outras doencas
+Z87,Historia pessoal de outras doencas e afeccoes
+Z88,Historia pessoal de alergia a drogas medicamentos e substancias biologicas
+Z89,Ausencia adquirida de membros
+Z90,Ausencia adquirida de orgaos nao classificada em outra parte
+Z91,Historia pessoal de fatores de risco nao classificados em outra parte
+Z92,Historia pessoal de tratamento medico
+Z93,Aberturas artificiais
+Z94,Orgaos e tecidos transplantados
+Z95,Presenca de implantes e enxertos cardiacos e vasculares
+Z96,Presenca de outros implantes funcionais
+Z97,Presenca de outros dispositivos
+Z98,Outros estados pos-cirurgicos
+Z99,Dependencia de maquinas e dispositivos capacitantes nao classificada em outra parte

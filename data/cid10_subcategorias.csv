@@ -1,0 +1,502 @@
+COD,DESCRICAO
+S000,Traumatismo superficial do couro cabeludo
+S001,Contusao da palpebra e da regiao periocular
+S002,Outros traumatismos superficiais da palpebra e da regiao periocular
+S003,Traumatismo superficial do nariz
+S004,Traumatismo superficial do ouvido
+S005,Traumatismo superficial do labio e da cavidade oral
+S007,Traumatismos superficiais multiplos da cabeca
+S008,Traumatismo superficial de outras partes da cabeca
+S009,Traumatismo superficial da cabeca parte nao especificada
+S010,Ferimento do couro cabeludo
+S011,Ferimento da palpebra e da regiao periocular
+S012,Ferimento do nariz
+S013,Ferimento do ouvido
+S014,Ferimento da bochecha e da regiao temporo-mandibular
+S015,Ferimento do labio e da cavidade oral
+S017,Ferimentos multiplos da cabeca
+S018,Ferimento de outras partes da cabeca
+S019,Ferimento da cabeca parte nao especificada
+S020,Fratura da abobada do cranio
+S021,Fratura da base do cranio
+S022,Fratura dos ossos nasais
+S023,Fratura do assoalho da orbita
+S024,Fratura dos ossos malares e maxilares
+S025,Fratura de dentes
+S026,Fratura da mandibula
+S027,Fraturas multiplas envolvendo os ossos do cranio e da face
+S028,Fratura de outros ossos do cranio e da face
+S029,Fratura do cranio ou dos ossos da face parte nao especificada
+S030,Luxacao do maxilar
+S031,Luxacao da cartilagem do septo nasal
+S032,Luxacao de dente
+S033,Luxacao de outras partes e de partes nao especificadas da cabeca
+S034,Entorse e distensao de articulacao do maxilar
+S035,Entorse e distensao de articulacoes e ligamentos de outras partes da cabeca
+S040,Traumatismo do nervo e trato olfativo
+S041,Traumatismo do nervo optico e das vias opticas
+S042,Traumatismo do nervo oculomotor
+S043,Traumatismo do nervo trigemeo
+S044,Traumatismo do nervo abducente
+S045,Traumatismo do nervo facial
+S049,Traumatismo de nervo craniano nao especificado
+S050,Traumatismo da conjuntiva e abrasao da cornea sem mencao de corpo estranho
+S051,Contusao do globo ocular e dos tecidos da orbita
+S052,Laceracoes e rotura do olho com prolapso ou perda de tecido intra-ocular
+S053,Laceracoes do olho sem prolapso ou perda de tecido intra-ocular
+S054,Ferimento penetrante da orbita com ou sem corpo estranho
+S055,Ferimento penetrante do globo ocular com corpo estranho
+S056,Ferimento penetrante do globo ocular sem corpo estranho
+S057,Avulsao do olho
+S058,Outros traumatismos do olho e da orbita
+S059,Traumatismo do olho e da orbita parte nao especificada
+S060,Concussao cerebral
+S061,Edema cerebral traumatico
+S062,Traumatismo cerebral difuso
+S063,Traumatismo cerebral focal
+S064,Hemorragia epidural
+S065,Hemorragia subdural traumatica
+S066,Hemorragia subaracnoide traumatica
+S067,Traumatismo intracraniano com coma prolongado
+S068,Outros traumatismos intracranianos
+S069,Traumatismo intracraniano nao especificado
+S070,Lesao por esmagamento da face
+S071,Lesao por esmagamento do cranio
+S078,Lesao por esmagamento de outras partes da cabeca
+S079,Lesao por esmagamento da cabeca parte nao especificada
+S080,Avulsao do couro cabeludo
+S081,Amputacao traumatica da orelha
+S088,Amputacao traumatica de outras partes da cabeca
+S089,Amputacao traumatica de parte nao especificada da cabeca
+S090,Traumatismo dos vasos sanguineos da cabeca nao classificados em outra parte
+S097,Traumatismos multiplos da cabeca
+S098,Outros traumatismos especificados da cabeca
+S099,Traumatismo nao especificado da cabeca
+S100,Contusao da garganta
+S101,Outros traumatismos superficiais e os nao especificados da garganta
+S107,Traumatismos superficiais multiplos do pescoco
+S108,Traumatismo superficial de outras partes do pescoco
+S109,Traumatismo superficial do pescoco parte nao especificada
+S110,Ferimento envolvendo a laringe e a traqueia
+S112,Ferimento envolvendo a glandula tireoide
+S117,Ferimentos multiplos do pescoco
+S118,Ferimento de outras partes do pescoco
+S119,Ferimento do pescoco parte nao especificada
+S120,Fratura da primeira vertebra cervical
+S121,Fratura da segunda vertebra cervical
+S122,Fratura de outras vertebras cervicais especificadas
+S127,Fraturas multiplas da coluna cervical
+S129,Fratura da coluna cervical nao especificada
+S130,Rotura traumatica de disco cervical intervertebral
+S131,Luxacao de vertebra cervical
+S132,Luxacao de outras partes e de partes nao especificadas do pescoco
+S133,Luxacoes multiplas do pescoco
+S134,Entorse e distensao da coluna cervical
+S140,Concussao e edema da medula cervical
+S141,Outros traumatismos e os nao especificados da medula cervical
+S142,Traumatismo de raiz nervosa da coluna cervical
+S143,Traumatismo do plexo braquial
+S149,Traumatismo de nervos nao especificados do pescoco
+S150,Traumatismo da arteria carotida
+S151,Traumatismo da arteria vertebral
+S152,Traumatismo da veia jugular externa
+S153,Traumatismo da veia jugular interna
+S157,Traumatismo de vasos sanguineos multiplos ao nivel do pescoco
+S158,Traumatismo de outros vasos sanguineos ao nivel do pescoco
+S159,Traumatismo de vaso sanguineo nao especificado ao nivel do pescoco
+S200,Contusao da mama
+S201,Outros traumatismos superficiais e os nao especificados da mama
+S202,Contusao do torax
+S203,Outros traumatismos superficiais da parede anterior do torax
+S204,Outros traumatismos superficiais da parede posterior do torax
+S207,Traumatismos superficiais multiplos do torax
+S208,Traumatismo superficial de outras partes e de partes nao especificadas do torax
+S210,Ferimento da mama
+S211,Ferimento da parede anterior do torax
+S212,Ferimento da parede posterior do torax
+S217,Ferimentos multiplos da parede toracica
+S219,Ferimento do torax parte nao especificada
+S220,Fratura de vertebra toracica
+S221,Fraturas multiplas da coluna toracica
+S222,Fratura do esterno
+S223,Fratura de costela
+S224,Fraturas multiplas de costelas
+S225,Torax fundido
+S228,Fratura de outras partes osseas do torax
+S229,Fratura da coluna toracica parte nao especificada
+S300,Contusao da regiao lombossacra e da pelve
+S301,Contusao da parede abdominal
+S302,Contusao dos orgaos genitais externos
+S307,Traumatismos superficiais multiplos do abdome dorso e pelve
+S310,Ferimento da regiao lombossacra e da pelve
+S311,Ferimento da parede abdominal
+S312,Ferimento do penis
+S313,Ferimento do escroto e do testiculo
+S314,Ferimento da vagina e da vulva
+S315,Ferimento de outras partes e de partes nao especificadas dos orgaos genitais externos
+S317,Ferimentos multiplos do abdome do dorso e da pelve
+S400,Contusao do ombro e do braco
+S401,Outros traumatismos superficiais e os nao especificados do ombro e do braco
+S407,Traumatismos superficiais multiplos do ombro e do braco
+S408,Outros traumatismos superficiais do ombro e do braco
+S409,Traumatismo superficial nao especificado do ombro e do braco
+S410,Ferimento do ombro
+S411,Ferimento do braco
+S417,Ferimentos multiplos do ombro e do braco
+S418,Ferimento de outras partes e de partes nao especificadas da cintura escapular
+S420,Fratura da clavicula
+S421,Fratura da omoplata
+S422,Fratura da extremidade superior do umero
+S423,Fratura da diafise do umero
+S424,Fratura da extremidade inferior do umero
+S427,Fraturas multiplas da clavicula da omoplata e do umero
+S428,Fratura de outras partes do ombro e do braco
+S429,Fratura da cintura escapular parte nao especificada
+S430,Luxacao da articulacao do ombro
+S431,Luxacao da articulacao acromioclavicular
+S432,Luxacao da articulacao esternoclavicular
+S433,Luxacao de outras partes e de partes nao especificadas da cintura escapular
+S434,Entorse e distensao da articulacao do ombro
+S437,Entorse e distensao de outras partes e de partes nao especificadas da cintura escapular
+S500,Contusao do cotovelo
+S501,Contusao de outras partes e de partes nao especificadas do antebraco
+S507,Traumatismos superficiais multiplos do antebraco
+S508,Outros traumatismos superficiais do antebraco
+S509,Traumatismo superficial do antebraco nao especificado
+S510,Ferimento do cotovelo
+S517,Ferimentos multiplos do antebraco
+S518,Ferimento de outras partes do antebraco
+S519,Ferimento de antebraco parte nao especificada
+S520,Fratura da extremidade superior do cubito
+S521,Fratura da extremidade superior do radio
+S522,Fratura da diafise do cubito
+S523,Fratura da diafise do radio
+S524,Fratura das diafises do cubito e do radio
+S525,Fratura da extremidade distal do radio
+S526,Fratura da extremidade inferior do cubito e do radio
+S527,Fraturas multiplas do antebraco
+S529,Fratura do antebraco parte nao especificada
+S530,Luxacao da cabeca do radio
+S531,Luxacao do cotovelo nao especificada
+S532,Luxacao traumatica da cabeca do radio
+S533,Luxacao traumatica de outras partes e de partes nao especificadas do antebraco
+S534,Entorse e distensao do cotovelo
+S600,Contusao de dedo sem lesao da unha
+S601,Contusao de dedo com lesao da unha
+S602,Contusao de outras partes do punho e da mao
+S607,Traumatismos superficiais multiplos do punho e da mao
+S608,Outros traumatismos superficiais do punho e da mao
+S609,Traumatismo superficial do punho e da mao nao especificado
+S610,Ferimento de dedo sem lesao da unha
+S611,Ferimento de dedo com lesao da unha
+S617,Ferimentos multiplos do punho e da mao
+S618,Ferimento de outras partes do punho e da mao
+S619,Ferimento do punho e da mao parte nao especificada
+S620,Fratura do osso navicular da mao
+S621,Fratura de outros ossos do carpo
+S622,Fratura do primeiro metacarpiano
+S623,Fratura de outros ossos do metacarpo
+S624,Fraturas multiplas de ossos do metacarpo
+S625,Fratura do polegar
+S626,Fratura de outros dedos
+S627,Fraturas multiplas de dedos
+S628,Fratura de outras partes e de partes nao especificadas do punho e da mao
+S630,Luxacao do punho
+S631,Luxacao de dedo da mao
+S632,Luxacoes multiplas dos dedos
+S633,Rotura traumatica de ligamento do punho e do carpo
+S634,Rotura traumatica de ligamento do dedo ao nivel das articulacoes metacarpofalangicas
+S635,Entorse e distensao do punho
+S636,Entorse e distensao de dedo da mao
+S637,Entorse e distensao de outras partes e de partes nao especificadas da mao
+S640,Traumatismo do nervo cubital ao nivel do punho e da mao
+S641,Traumatismo do nervo mediano ao nivel do punho e da mao
+S642,Traumatismo do nervo radial ao nivel do punho e da mao
+S700,Contusao do quadril
+S701,Contusao da coxa
+S707,Traumatismos superficiais multiplos do quadril e da coxa
+S708,Outros traumatismos superficiais do quadril e da coxa
+S710,Ferimento do quadril
+S711,Ferimento da coxa
+S717,Ferimentos multiplos do quadril e da coxa
+S718,Ferimento de outras partes e de partes nao especificadas da cintura pelvica
+S720,Fratura do colo do femur
+S721,Fratura pertrocanteriana
+S722,Fratura subtrocanteriana
+S723,Fratura da diafise do femur
+S724,Fratura da extremidade distal do femur
+S727,Fraturas multiplas do femur
+S728,Fraturas de outras partes do femur
+S729,Fratura do femur parte nao especificada
+S730,Luxacao do quadril
+S731,Entorse e distensao do quadril
+S800,Contusao do joelho
+S801,Contusao de outras partes e de partes nao especificadas da perna
+S807,Traumatismos superficiais multiplos da perna
+S808,Outros traumatismos superficiais da perna
+S809,Traumatismo superficial da perna nao especificado
+S810,Ferimento do joelho
+S817,Ferimentos multiplos da perna
+S818,Ferimento de outras partes da perna
+S819,Ferimento da perna parte nao especificada
+S820,Fratura da rotula
+S821,Fratura da extremidade proximal da tibia
+S822,Fratura da diafise da tibia
+S823,Fratura da extremidade distal da tibia
+S824,Fratura da fibula
+S825,Fratura do maleolo medial
+S826,Fratura do maleolo lateral
+S827,Fraturas multiplas da perna
+S828,Fratura de outras partes da perna
+S829,Fratura da perna parte nao especificada
+S830,Luxacao da rotula
+S831,Luxacao do joelho
+S832,Rotura de menisco recente
+S833,Rotura recente da cartilagem articular do joelho
+S834,Entorse e distensao envolvendo ligamento colateral do joelho
+S835,Entorse e distensao envolvendo ligamento cruzado do joelho
+S836,Entorse e distensao de outras partes e de partes nao especificadas do joelho
+S837,Lesao de estruturas multiplas do joelho
+S900,Contusao do tornozelo
+S901,Contusao de artelho sem lesao da unha
+S902,Contusao de artelho com lesao da unha
+S903,Contusao de outras partes e de partes nao especificadas do pe
+S907,Traumatismos superficiais multiplos do tornozelo e do pe
+S908,Outros traumatismos superficiais do tornozelo e do pe
+S909,Traumatismo superficial do tornozelo e do pe nao especificado
+S910,Ferimento do tornozelo
+S911,Ferimento do artelho sem lesao da unha
+S912,Ferimento do artelho com lesao da unha
+S913,Ferimento de outras partes do pe
+S917,Ferimentos multiplos do tornozelo e do pe
+S920,Fratura do calcaneo
+S921,Fratura do astragalo
+S922,Fratura de outros ossos do tarso
+S923,Fratura de ossos do metatarso
+S924,Fratura do hallux
+S925,Fratura de outro artelho
+S927,Fraturas multiplas do pe
+S929,Fratura do pe nao especificada
+S930,Luxacao da articulacao do tornozelo
+S931,Luxacao do artelho
+S932,Rotura de ligamentos ao nivel do tornozelo e do pe
+S933,Luxacao de outras partes e de partes nao especificadas do pe
+S934,Entorse e distensao do tornozelo
+S936,Entorse e distensao de outras partes e de partes nao especificadas do pe
+T000,Traumatismos superficiais envolvendo a cabeca com o pescoco
+T001,Traumatismos superficiais envolvendo o torax com o abdome dorso e pelve
+T002,Traumatismos superficiais envolvendo regioes multiplas dos membros superiores
+T003,Traumatismos superficiais envolvendo regioes multiplas dos membros inferiores
+T006,Traumatismos superficiais envolvendo regioes multiplas dos membros superiores com inferiores
+T008,Traumatismos superficiais envolvendo outras combinacoes de regioes do corpo
+T009,Traumatismos superficiais multiplos nao especificados
+T020,Fraturas envolvendo cabeca com pescoco
+T021,Fraturas envolvendo torax com coluna lombar e pelve
+T022,Fraturas envolvendo regioes multiplas de um membro superior
+T023,Fraturas envolvendo regioes multiplas de um membro inferior
+T024,Fraturas envolvendo regioes multiplas de ambos os membros superiores
+T025,Fraturas envolvendo regioes multiplas de ambos os membros inferiores
+T026,Fraturas envolvendo regioes multiplas dos membros superiores com inferiores
+T027,Fraturas envolvendo torax com coluna lombar pelve e membro
+T028,Fraturas envolvendo outras combinacoes de regioes do corpo
+T029,Fraturas multiplas nao especificadas
+T140,Traumatismo superficial de regiao nao especificada do corpo
+T141,Ferimento de regiao nao especificada do corpo
+T142,Fratura de regiao nao especificada do corpo
+T143,Luxacao entorse e distensao de regiao nao especificada do corpo
+T144,Traumatismo de nervos de regiao nao especificada do corpo
+T145,Traumatismo de vasos sanguineos de regiao nao especificada do corpo
+T146,Traumatismo de musculos e tendoes de regiao nao especificada do corpo
+T148,Outros traumatismos de regiao nao especificada do corpo
+T149,Traumatismo nao especificado
+T150,Corpo estranho na cornea
+T151,Corpo estranho no saco conjuntival
+T159,Corpo estranho em parte nao especificada do olho externo
+T170,Corpo estranho no seio piriforme
+T171,Corpo estranho na narina
+T172,Corpo estranho na faringe
+T173,Corpo estranho na laringe
+T174,Corpo estranho na traqueia
+T178,Corpo estranho em outros locais e em locais multiplos do trato respiratorio
+T179,Corpo estranho no trato respiratorio parte nao especificada
+T180,Corpo estranho na boca
+T181,Corpo estranho no esofago
+T182,Corpo estranho no estomago
+T183,Corpo estranho no intestino delgado
+T184,Corpo estranho no colon
+T185,Corpo estranho no anus e no reto
+T189,Corpo estranho no aparelho digestivo parte nao especificada
+T200,Queimadura da cabeca e do pescoco grau nao especificado
+T201,Queimadura de primeiro grau da cabeca e do pescoco
+T202,Queimadura de segundo grau da cabeca e do pescoco
+T203,Queimadura de terceiro grau da cabeca e do pescoco
+T210,Queimadura do tronco grau nao especificado
+T211,Queimadura de primeiro grau do tronco
+T212,Queimadura de segundo grau do tronco
+T213,Queimadura de terceiro grau do tronco
+T220,Queimadura do ombro e do membro superior grau nao especificado
+T221,Queimadura de primeiro grau do ombro e do membro superior
+T222,Queimadura de segundo grau do ombro e do membro superior
+T223,Queimadura de terceiro grau do ombro e do membro superior
+T230,Queimadura do punho e da mao grau nao especificado
+T231,Queimadura de primeiro grau do punho e da mao
+T232,Queimadura de segundo grau do punho e da mao
+T233,Queimadura de terceiro grau do punho e da mao
+T240,Queimadura do quadril e do membro inferior grau nao especificado
+T241,Queimadura de primeiro grau do quadril e do membro inferior
+T242,Queimadura de segundo grau do quadril e do membro inferior
+T243,Queimadura de terceiro grau do quadril e do membro inferior
+T250,Queimadura do tornozelo e do pe grau nao especificado
+T251,Queimadura de primeiro grau do tornozelo e do pe
+T252,Queimadura de segundo grau do tornozelo e do pe
+T253,Queimadura de terceiro grau do tornozelo e do pe
+T260,Queimadura da palpebra e da regiao periocular
+T261,Queimadura da cornea e do saco conjuntival
+T262,Queimadura com resultante rotura e destruicao do globo ocular
+T263,Queimadura de outras partes do olho e dos seus anexos
+T264,Queimadura do olho e anexos parte nao especificada
+T290,Queimaduras de regioes multiplas grau nao especificado
+T291,Queimaduras de regioes multiplas mencionadas com nenhuma mais que primeiro grau
+T292,Queimaduras de regioes multiplas mencionadas com nenhuma mais que segundo grau
+T293,Queimaduras de regioes multiplas mencionadas com pelo menos uma de terceiro grau
+T300,Queimadura de regiao nao especificada do corpo grau nao especificado
+T700,Barotrauma do ouvido medio
+T701,Barotrauma dos seios da face
+T702,Outros efeitos da grande altitude e os nao especificados
+T703,Doenca de descompressao (dos mergulhadores)
+T704,Efeitos de liquidos com alta pressao
+T708,Outros efeitos da pressao atmosferica e da pressao da agua
+T709,Efeito nao especificado de pressao atmosferica e da pressao da agua
+T710,Asfixia
+T711,Afogamento e submersao nao fatal
+T750,Efeitos do raio
+T751,Afogamento e submersao nao-fatal
+T752,Efeitos da vibracao
+T753,Mal do movimento
+T754,Efeitos da corrente eletrica
+T780,Choque anafilatico devido a intolerancia alimentar
+T781,Outras reacoes adversas a alimentos nao classificadas em outra parte
+T782,Choque anafilatico nao especificado
+T783,Angioedema
+T784,Alergia nao especificada
+T788,Outros efeitos adversos nao classificados em outra parte
+T789,Efeito adverso nao especificado
+T790,Embolia gasosa (traumatica)
+T791,Embolia gordurosa (traumatica)
+T792,Hemorragia traumatica secundaria e recorrente
+T793,Infeccao pos-traumatica de ferimento nao classificada em outra parte
+T794,Choque traumatico
+T795,Anuria traumatica
+T796,Isquemia muscular traumatica
+T797,Enfisema subcutaneo traumatico
+T798,Outras complicacoes precoces de traumatismo
+T799,Complicacao precoce nao especificada de traumatismo
+T810,Hemorragia e hematoma complicando procedimento nao classificado em outra parte
+T811,Choque durante ou resultante de procedimento nao classificado em outra parte
+T812,Perfuracao e laceracoes acidentais durante um procedimento
+T813,Deiscencia de ferida operatoria nao classificada em outra parte
+T814,Infeccao subsequente a procedimento nao classificada em outra parte
+T815,Corpo estranho deixado acidentalmente em cavidade ou ferida operatoria
+T816,Reacao aguda a substancia estranha deixada acidentalmente durante procedimento
+T817,Complicacoes vasculares consequentes a procedimento nao classificadas em outra parte
+T818,Outras complicacoes de procedimentos nao classificadas em outra parte
+T819,Complicacao nao especificada de procedimento
+T880,Infeccao subsequente a imunizacao
+T881,Outras complicacoes subsequentes a imunizacao nao classificadas em outra parte
+T882,Choque devido a anestesia
+T883,Hipertermia maligna devida a anestesia
+T884,Intubacao dificil ou fracassada
+T885,Outras complicacoes de anestesia
+T886,Choque anafilatico devido a efeito adverso de droga ou medicamento corretos
+T887,Efeito adverso nao especificado de droga ou medicamento
+T888,Outras complicacoes especificadas de cuidados medicos e cirurgicos nao classificadas
+T889,Complicacao nao especificada de cuidados medicos e cirurgicos
+W200,Impacto causado por objeto lancado arremessado ou em queda - residencia
+W201,Impacto causado por objeto lancado arremessado ou em queda - habitacao coletiva
+W202,Impacto causado por objeto lancado arremessado ou em queda - escola
+W203,Impacto causado por objeto lancado arremessado ou em queda - area para pratica de esporte
+W204,Impacto causado por objeto lancado arremessado ou em queda - rua e estrada
+W205,Impacto causado por objeto lancado arremessado ou em queda - area de comercio e servicos
+W206,Impacto causado por objeto lancado arremessado ou em queda - area industrial e em construcao
+W207,Impacto causado por objeto lancado arremessado ou em queda - fazenda
+W208,Impacto causado por objeto lancado arremessado ou em queda - outros locais especificados
+W209,Impacto causado por objeto lancado arremessado ou em queda - local nao especificado
+W230,Apertado comprimido ou esmagado dentro de ou entre objetos - residencia
+W234,Apertado comprimido ou esmagado dentro de ou entre objetos - rua e estrada
+W235,Apertado comprimido ou esmagado dentro de ou entre objetos - area de comercio e servicos
+W236,Apertado comprimido ou esmagado dentro de ou entre objetos - area industrial e em construcao
+W239,Apertado comprimido ou esmagado dentro de ou entre objetos - local nao especificado
+W260,Contato com faca espada e punhal - residencia
+W264,Contato com faca espada e punhal - rua e estrada
+W265,Contato com faca espada e punhal - area de comercio e servicos
+W266,Contato com faca espada e punhal - area industrial e em construcao
+W269,Contato com faca espada e punhal - local nao especificado
+W270,Contato com ferramentas manuais sem motor - residencia
+W274,Contato com ferramentas manuais sem motor - rua e estrada
+W276,Contato com ferramentas manuais sem motor - area industrial e em construcao
+W279,Contato com ferramentas manuais sem motor - local nao especificado
+W290,Contato com utensilios manuais e aparelhos domesticos com motor - residencia
+W295,Contato com utensilios manuais e aparelhos domesticos com motor - area de comercio e servicos
+W296,Contato com utensilios manuais e aparelhos domesticos com motor - area industrial e construcao
+W299,Contato com utensilios manuais e aparelhos domesticos com motor - local nao especificado
+W300,Contato com maquinaria agricola - residencia
+W304,Contato com maquinaria agricola - rua e estrada
+W307,Contato com maquinaria agricola - fazenda
+W309,Contato com maquinaria agricola - local nao especificado
+W310,Contato com outras maquinas e com as nao especificadas - residencia
+W314,Contato com outras maquinas e com as nao especificadas - rua e estrada
+W315,Contato com outras maquinas e com as nao especificadas - area de comercio e servicos
+W316,Contato com outras maquinas e com as nao especificadas - area industrial e em construcao
+W319,Contato com outras maquinas e com as nao especificadas - local nao especificado
+W340,Projeteis de outras armas de fogo e das nao especificadas - residencia
+W344,Projeteis de outras armas de fogo e das nao especificadas - rua e estrada
+W349,Projeteis de outras armas de fogo e das nao especificadas - local nao especificado
+W450,Penetracao de corpo estranho atraves da pele - residencia
+W454,Penetracao de corpo estranho atraves da pele - rua e estrada
+W455,Penetracao de corpo estranho atraves da pele - area de comercio e servicos
+W456,Penetracao de corpo estranho atraves da pele - area industrial e em construcao
+W459,Penetracao de corpo estranho atraves da pele - local nao especificado
+W490,Exposicao a forcas mecanicas inanimadas nao especificadas - residencia
+W494,Exposicao a forcas mecanicas inanimadas nao especificadas - rua e estrada
+W496,Exposicao a forcas mecanicas inanimadas nao especificadas - area industrial e em construcao
+W499,Exposicao a forcas mecanicas inanimadas nao especificadas - local nao especificado
+W500,Golpe pancada ou mordedura infligidos por outra pessoa - residencia
+W504,Golpe pancada ou mordedura infligidos por outra pessoa - rua e estrada
+W505,Golpe pancada ou mordedura infligidos por outra pessoa - area de comercio e servicos
+W509,Golpe pancada ou mordedura infligidos por outra pessoa - local nao especificado
+W540,Mordedura ou golpe provocado por cao - residencia
+W544,Mordedura ou golpe provocado por cao - rua e estrada
+W549,Mordedura ou golpe provocado por cao - local nao especificado
+W550,Mordedura ou golpe provocado por outros animais mamiferos - residencia
+W554,Mordedura ou golpe provocado por outros animais mamiferos - rua e estrada
+W557,Mordedura ou golpe provocado por outros animais mamiferos - fazenda
+W559,Mordedura ou golpe provocado por outros animais mamiferos - local nao especificado
+W570,Mordedura ou picada de inseto e de outros artropodes - residencia
+W574,Mordedura ou picada de inseto e de outros artropodes - rua e estrada
+W577,Mordedura ou picada de inseto e de outros artropodes - fazenda
+W579,Mordedura ou picada de inseto e de outros artropodes - local nao especificado
+X200,Contato com serpentes e lagartos venenosos - residencia
+X204,Contato com serpentes e lagartos venenosos - rua e estrada
+X207,Contato com serpentes e lagartos venenosos - fazenda
+X209,Contato com serpentes e lagartos venenosos - local nao especificado
+X210,Contato com aranhas venenosas - residencia
+X214,Contato com aranhas venenosas - rua e estrada
+X219,Contato com aranhas venenosas - local nao especificado
+X220,Contato com escorpioes - residencia
+X224,Contato com escorpioes - rua e estrada
+X229,Contato com escorpioes - local nao especificado
+X230,Contato com abelhas vespas e vespoes - residencia
+X234,Contato com abelhas vespas e vespoes - rua e estrada
+X237,Contato com abelhas vespas e vespoes - fazenda
+X239,Contato com abelhas vespas e vespoes - local nao especificado
+X580,Exposicao a outros fatores especificados - residencia
+X584,Exposicao a outros fatores especificados - rua e estrada
+X586,Exposicao a outros fatores especificados - area industrial e em construcao
+X589,Exposicao a outros fatores especificados - local nao especificado
+X590,Exposicao a fatores nao especificados - residencia
+X594,Exposicao a fatores nao especificados - rua e estrada
+X595,Exposicao a fatores nao especificados - area de comercio e servicos
+X596,Exposicao a fatores nao especificados - area industrial e em construcao
+X599,Exposicao a fatores nao especificados - local nao especificado
+Y960,Circunstancia relativa a condicoes de trabalho
+Y969,Circunstancia relativa a condicoes de trabalho nao especificada

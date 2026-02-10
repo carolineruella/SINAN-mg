@@ -1,0 +1,450 @@
+COD_FAMILIA,DESCRICAO_FAMILIA
+0000,Forcas Armadas
+0201,Tenentes da policia militar
+0202,Tenentes do corpo de bombeiros militares
+0211,Subtenentes e sargentos da policia militar
+0212,Subtenentes e sargentos do corpo de bombeiros militares
+0302,Cabos e soldados do corpo de bombeiros militares
+0312,Cabos e soldados da policia militar
+1112,Dirigentes e administradores de organizacao de interesse publico
+1114,Dirigentes e administradores de organizacoes de defesa de direitos
+1115,Dirigentes de partidos politicos e organizacoes associativas
+1210,Diretores gerais
+1223,Diretores de operacoes de obras e manutencao
+1224,Diretores de operacoes comerciais e financeiras
+1225,Diretores de recursos humanos e relacoes de trabalho
+1231,Diretores de empresas e organizacoes (exceto de interesse publico)
+1238,Diretores de operacoes de servicos em empresa de turismo hospedagem e alimentacao
+1312,Diretores de areas de apoio
+1313,Diretores de areas de producao e operacoes
+1411,Gerentes de producao e operacoes
+1412,Gerentes de areas de apoio
+1413,Gerentes de comercio atacadista e varejista
+1414,Gerentes de operacoes de servicos em empresas de turismo hospedagem e alimentacao
+1415,Gerentes de operacoes de servicos de transporte armazenagem e comunicacao
+1416,Gerentes de operacoes de servicos de empresa de saude e educacao
+1417,Gerentes de operacoes de servicos em empresas de servicos pessoais culturais e sociais
+1421,Gerentes administrativos financeiros e de riscos
+1422,Gerentes de comercializacao marketing e comunicacao
+1423,Gerentes de pesquisa e desenvolvimento
+1424,Gerentes de operacoes de tecnologia da informacao
+1425,Gerentes de logistica e suprimentos
+1427,Gerentes de recursos humanos e relacoes do trabalho
+2021,Engenheiros mecatronicos
+2031,Pesquisadores das ciencias naturais e exatas
+2032,Pesquisadores de engenharia e tecnologia
+2123,Engenheiros eletrotecnicos e eletronicos
+2124,Engenheiros de telecomunicacoes
+2132,Programadores e analistas de sistemas
+2134,Analistas de tecnologia da informacao
+2140,Arquitetos e urbanistas
+2141,Arquitetos de edificacoes
+2142,Engenheiros civis e afins
+2143,Engenheiros eletricistas eletronicos e afins
+2144,Engenheiros mecanicos e afins
+2146,Engenheiros de minas e afins
+2147,Engenheiros quimicos e afins
+2149,Engenheiros agronomos e afins
+2151,Engenheiros de producao e qualidade
+2211,Biologos e afins
+2212,Biomedicos
+2221,Medicos clinicos
+2231,Medicos cirurgioes
+2232,Medicos do trabalho
+2233,Medicos em diagnostico por imagem e metodos terapeuticos
+2234,Medicos em medicina intensiva
+2235,Medicos em saude publica e epidemiologia
+2236,Medicos legistas
+2237,Medicos peritos
+2241,Medicos veterinarios
+2251,Odontologos
+2263,Fisioterapeutas
+2311,Professores de nivel superior na educacao infantil e no ensino fundamental
+2312,Professores de nivel superior no ensino medio
+2313,Professores e instrutores no ensino profissional
+2321,Professores de nivel superior na educacao superior
+2344,Professores de educacao fisica
+2345,Professores de educacao especial
+2346,Professores de artes e cultura
+2392,Professores leigos no ensino fundamental
+2394,Programadores instrutores e avaliadores de ensino
+2410,Advogados
+2413,Advogados e procuradores de empresa
+2424,Analistas de recursos humanos
+2429,Especialistas em recursos humanos
+2512,Contadores e auditores
+2515,Administradores
+2516,Administradores de empresas
+2521,Administradores de servicos de saude
+2522,Administradores de politicas publicas
+2523,Administradores de servicos de educacao
+2524,Analistas de negocios
+2525,Gestores de meio ambiente
+2531,Profissionais de relacoes publicas
+2533,Jornalistas e redatores
+2541,Profissionais de marketing e publicidade
+2543,Designers de produto e de moda
+2544,Designers de interiores e ambientes
+2611,Profissionais do jornalismo
+2612,Profissionais de relacoes publicas
+2613,Arquivologos e museologos
+2614,Bibliotecarios e documentalistas
+2616,Filosofos e cientistas politicos
+2617,Economistas
+2618,Geografos e antropologos
+2621,Profissionais da biotecnologia
+2624,Artistas visuais e designers
+2631,Ministros de culto credos religiosos e afins
+3001,Tecnicos de laboratorio industrial
+3003,Tecnicos em eletromedicina
+3011,Tecnicos em mecatronica
+3012,Tecnicos em automacao industrial
+3111,Tecnicos em quimica
+3114,Tecnicos em geologia
+3115,Tecnicos em mineracao
+3116,Tecnicos em geofisica
+3121,Tecnicos em construcao civil (edificacoes)
+3122,Tecnicos em construcao civil (obras de infraestrutura)
+3123,Tecnicos em agrimensura
+3131,Tecnicos em eletrotecnica
+3132,Tecnicos em eletronica
+3133,Tecnicos em telecomunicacoes
+3134,Tecnicos em fotonica
+3135,Tecnicos em calibracao e instrumentacao
+3141,Tecnicos mecanicos na fabricacao e montagem de maquinas
+3142,Tecnicos mecanicos (manutencao)
+3143,Tecnicos mecanicos na fabricacao de ferramentas e utensilios
+3144,Tecnicos em mecatronica
+3146,Tecnicos em automobilistica
+3147,Tecnicos em refrigeracao e climatizacao
+3163,Tecnicos em materiais construcao e corrosao
+3171,Tecnicos em programacao
+3172,Tecnicos em operacao e monitoracao de computadores
+3180,Desenhistas tecnicos e modelistas
+3181,Desenhistas tecnicos da construcao civil e arquitetura
+3183,Desenhistas tecnicos em eletricidade eletronica e telecomunicacoes
+3184,Desenhistas tecnicos mecanicos
+3185,Desenhistas tecnicos e modelistas (vidros ceramicas e afins)
+3186,Desenhistas projetistas de construcao civil e arquitetura
+3188,Desenhistas projetistas da eletronica
+3191,Tecnicos em logistica de transportes
+3201,Tecnicos em biologia
+3211,Tecnicos e auxiliares de enfermagem
+3212,Tecnicos em oftalmologia e optometria
+3222,Tecnicos em saude bucal e protese dentaria
+3224,Tecnicos em operacao de equipamentos de diagnostico
+3225,Tecnicos em terapias complementares e esteticas
+3241,Tecnicos em equipamentos biomedicos
+3242,Tecnicos de imobilizacoes ortopedicas
+3250,Tecnicos em farmacia e manipulacao farmaceutica
+3251,Tecnicos de odontologia
+3252,Tecnicos em nutricao e dietetica
+3281,Tecnicos em necrologia e taxidermia
+3311,Professores de nivel medio na educacao infantil
+3312,Professores de nivel medio no ensino fundamental
+3321,Professores leigos no ensino profissionalizante
+3331,Instrutores e professores de escolas livres
+3341,Inspetores de alunos e afins
+3411,Tecnicos em contabilidade
+3421,Tecnicos em administracao
+3422,Tecnicos em secretariado e afins
+3423,Tecnicos em seguros
+3425,Tecnicos em estatistica e matematica aplicada
+3511,Tecnicos em turismo
+3513,Tecnicos em servicos de alimentacao
+3514,Tecnicos em lazer e desportos
+3515,Tecnicos de apoio em pesquisa e desenvolvimento
+3516,Tecnicos em museologia e afins
+3517,Tecnicos em artes graficas
+3522,Agentes da saude e do meio ambiente
+3523,Agentes de protecao social
+3541,Agentes de defesa social
+3542,Agentes de inteligencia
+3543,Agentes de policia federal e policia civil
+3544,Agentes de seguranca penitenciaria
+3546,Papiloscopistas
+3547,Agentes de transito
+3548,Guardas civis municipais
+3711,Tecnicos em biblioteconomia
+3713,Tecnicos em artes graficas
+3714,Recreadores
+3741,Tecnicos em operacoes de camera de cinema e televisao
+3742,Tecnicos em audio
+3751,Decoradores e vitrinistas
+3761,Bailarinos de dancas populares
+3762,Bailarinos de danca contemporanea
+3771,Atletas profissionais
+3772,Treinadores e preparadores fisicos
+3911,Tecnicos em seguranca do trabalho
+3912,Tecnicos em metrologia
+4101,Supervisores de servicos financeiros bancarios e de credito
+4102,Supervisores de servicos de contabilidade custos e orcamentos
+4110,Escriturarios de servicos bancarios
+4121,Escriturarios de contabilidade e de financas
+4131,Filadores de materias texteis
+4132,Operadores de tear
+4141,Almoxarifes e armazenistas
+4142,Apontadores e conferentes
+4151,Auxiliares de servicos de documentacao informacao e pesquisa
+4152,Auxiliares de servicos de biblioteca e documentacao
+4201,Supervisores de servicos postais telegrafo e afins
+4211,Caixas e bilheteiros
+4221,Recepcionistas
+4222,Telefonistas
+4223,Operadores de telemarketing
+4231,Porteiros e vigias
+5101,Supervisores dos servicos de transporte turismo hotelaria e alimentacao
+5102,Supervisores dos servicos de protecao e seguranca
+5112,Comissarios de bordo e afins
+5114,Guias de turismo
+5121,Trabalhadores dos servicos de hotelaria e alimentacao
+5131,Cozinheiros
+5132,Garcons barmen copeiros e sommeliers
+5133,Camareiros roupeiros e afins
+5134,Trabalhadores nos servicos de administracao de edificios
+5135,Porteiros e vigias
+5136,Faxineiros e serventes
+5141,Trabalhadores nos servicos de embelezamento e higiene
+5142,Lavadeiros e passadeiros
+5143,Trabalhadores nos servicos funerarios
+5151,Bombeiros e salva-vidas
+5152,Agentes de seguranca e vigilantes
+5153,Guardas e vigias
+5161,Trabalhadores nos servicos de protecao e seguranca pessoal
+5162,Policiais e guardas de transito
+5163,Bombeiros civis
+5164,Trabalhadores de servicos de saude
+5166,Agentes comunitarios de saude e afins
+5171,Trabalhadores nos servicos de coleta de residuos limpeza e conservacao de areas publicas
+5172,Catadores de material reciclavel
+5173,Coveiros e afins
+5174,Trabalhadores de servicos de manutencao de edificacoes
+5191,Trabalhadores dos servicos domesticos em geral
+5192,Cuidadores de idosos
+5193,Cuidadores de criancas e adolescentes
+5199,Outros trabalhadores dos servicos
+5201,Supervisores de vendas e de prestacao de servicos
+5211,Operadores do comercio em lojas e mercados
+5231,Vendedores em domicilio
+5241,Vendedores em quiosques e barracas
+5242,Vendedores a domicilio
+5243,Vendedores ambulantes
+6110,Produtores agropecuarios em geral
+6120,Produtores agricolas na cultura de graos e de plantas fibrosas
+6121,Produtores agricolas na olericultura e na floricultura
+6124,Produtores na exploracao pecuaria
+6125,Produtores na aquicultura e pesca
+6126,Produtores na exploracao agropecuaria mista
+6127,Produtores na silvicultura e exploracao florestal
+6131,Produtores agricolas polivalentes
+6132,Trabalhadores agropecuarios polivalentes
+6133,Supervisores na exploracao agropecuaria
+6134,Trabalhadores de apoio a agricultura
+6201,Trabalhadores na mecanizacao agropecuaria
+6210,Trabalhadores na exploracao agropecuaria
+6220,Trabalhadores de pecuaria
+6221,Trabalhadores na avicultura e cunicultura
+6223,Trabalhadores na suinocultura
+6224,Trabalhadores na pecuaria de animais de grande porte
+6225,Trabalhadores na criacao de insetos e animais uteis
+6226,Trabalhadores na pecuaria de animais de medio porte
+6227,Trabalhadores na pecuaria de animais de pequeno porte
+6230,Trabalhadores na exploracao florestal
+6231,Trabalhadores da mecanizacao florestal
+6232,Extrativistas florestais
+6233,Carvoeiros
+6301,Pescadores e cacadores
+6311,Trabalhadores na pesca artesanal
+6320,Trabalhadores na aquicultura
+6321,Trabalhadores na aquicultura de agua doce
+6322,Trabalhadores na aquicultura marinha
+6325,Extrativistas e beneficiadores de produtos aquaticos
+6326,Trabalhadores na pesca industrial
+6410,Trabalhadores agricolas na cultura de arroz
+6420,Trabalhadores agricolas na cultura de cana-de-acucar
+6430,Trabalhadores agricolas na cultura de cafe
+7101,Supervisores da extracao mineral e da construcao civil
+7102,Mestres e contramestres da construcao civil
+7111,Trabalhadores da extracao de minerais solidos
+7112,Garimpeiros e operadores de salinas
+7113,Encarregados de obras e supervisores da extracao mineral
+7121,Trabalhadores em fundacoes e estruturas de concreto
+7122,Trabalhadores de concreto armado
+7151,Trabalhadores de instalacoes eletricas
+7152,Montadores de equipamentos eletroeletronicos e telecomunicacoes
+7153,Instaladores e reparadores de linhas e cabos eletricos e de comunicacoes
+7154,Instaladores de sistemas eletroeletronicos de seguranca
+7155,Reparadores de equipamentos eletricos e eletronicos
+7156,Trabalhadores de estruturas de alvenaria
+7157,Pintores de obras e revestidores de interiores
+7161,Revestidores de concreto armado
+7163,Vidraceiros e gesseiros
+7164,Telhadores e toldeiros
+7165,Encanadores e instaladores de tubulacoes
+7166,Trabalhadores de calcetaria e de impermeabilizacao
+7170,Ajudantes de obras civis
+7201,Supervisores de usinagem soldagem e corte de metais
+7202,Supervisores de montagem mecanica
+7211,Ferramenteiros e afins
+7212,Preparadores e operadores de maquinas-ferramenta
+7213,Afiadores e polidores de metais
+7214,Operadores de maquinas de conformacao de metais
+7222,Caldeireiros e serralheiros
+7223,Operadores de equipamentos de acabamento de chapas e metais
+7224,Encanadores e instaladores de tubulacoes (industria)
+7231,Mecanicos de manutencao de maquinas industriais
+7232,Mecanicos de manutencao de maquinas pesadas e equipamentos agricolas
+7233,Mecanicos de manutencao de veiculos automotores
+7241,Montadores de maquinas industriais
+7242,Instaladores e montadores de equipamentos eletroeletronicos
+7243,Montadores de aparelhos e instrumentos de precisao e musicais
+7244,Montadores de equipamentos eletronicos
+7245,Montadores e instaladores de equipamentos de telecomunicacoes
+7250,Soldadores e oxicortadores
+7251,Soldadores
+7252,Brasadores
+7253,Montadores de estruturas metalicas
+7254,Operadores de soldagem e corte a gas e plasma
+7255,Fundidores
+7256,Operadores de laminacao
+7257,Trefiladores e estiradores de metais
+7301,Supervisores da industria textil
+7311,Preparadores de fibras texteis
+7313,Operadores de tear e maquinas similares
+7321,Trabalhadores de acabamento de materiais texteis
+7401,Supervisores de confeccao de roupas
+7411,Alfaiates costureiros e afins
+7421,Trabalhadores de colchoaria
+7502,Supervisores de curtimento e outras preparacoes de couros e peles
+7511,Curtidores e trabalhadores de acabamento de couros e peles
+7521,Trabalhadores da preparacao da confeccao de calcados e artefatos de couro
+7522,Sapateiros e afins
+7523,Cortadores de calcados e afins
+7524,Montadores de calcados
+7601,Supervisores nas industrias de madeira e do mobiliario
+7603,Supervisores de embalagem e etiquetagem
+7610,Trabalhadores do tratamento da madeira
+7612,Marceneiros e afins
+7613,Operadores de maquinas de usinar madeira
+7614,Trabalhadores de montagem de moveis e artefatos de madeira
+7621,Trabalhadores de fabricacao de estruturas e objetos de madeira e materiais trancados
+7622,Trabalhadores de fabricacao de pecas e objetos de cimento e fibrocimento
+7623,Trabalhadores de fabricacao de vidro e ceramica
+7630,Operadores de instalacoes de producao de metais e ligas
+7631,Trabalhadores de fabricacao de ceramica e porcelana
+7632,Vidreiros e ceramistas
+7633,Trabalhadores de fabricacao de material de construcao
+7641,Trabalhadores de fabricacao e preparacao de alimentos e bebidas
+7642,Trabalhadores de fabricacao e conservacao de alimentos
+7643,Trabalhadores de fabricacao de bebidas
+7650,Trabalhadores do tratamento de fumo e de fabricacao de charutos e cigarros
+7651,Trabalhadores na preparacao de graos
+7652,Trabalhadores na fabricacao e refino de acucar
+7653,Trabalhadores de tratamento de fumo
+7654,Trabalhadores na pasteurizacao do leite fabricacao de laticinios e afins
+7661,Trabalhadores de instalacoes de materiais de construcao
+7662,Operadores de laminacao e trefilacao
+7663,Trabalhadores de fundicao de metais puros e de ligas metalicas
+7681,Trabalhadores da fabricacao de municao e explosivos quimicos
+7682,Trabalhadores da fabricacao de ceramica para construcao
+7683,Trabalhadores da fabricacao de abrasivos
+7701,Trabalhadores em industrias quimicas biologicas e assemelhadas
+7711,Operadores de instalacoes quimicas
+7721,Trabalhadores da fabricacao de produtos farmaceuticos cosmeticos e afins
+7731,Trabalhadores de fabricacao de papel e papelao
+7732,Trabalhadores da confeccao de produtos de papel e papelao
+7733,Trabalhadores de fabricacao de produtos de borracha
+7734,Trabalhadores de fabricacao de produtos de plastico
+7735,Preparadores de pasta para fabricacao de papel
+7741,Trabalhadores da fabricacao de produtos de vidro
+7751,Trabalhadores na fabricacao de cachaca aguardente e outras bebidas destiladas
+7764,Trabalhadores na fabricacao de racoes
+7801,Supervisores de producao em industrias de transformacao
+7811,Operadores de equipamentos de moagem
+7813,Operadores de equipamentos de mistura
+7821,Operadores de fornos e reatores
+7822,Operadores de destilacao filtracao e reacao
+7823,Operadores de equipamentos de revestimento de superficie
+7824,Operadores de equipamentos de secagem
+7825,Operadores de caldeiras e vasos de pressao
+7826,Operadores de equipamentos de filtracao e separacao
+7827,Operadores de equipamentos de evaporacao
+7828,Operadores de outros equipamentos de processos quimicos
+7831,Trabalhadores em producao de refratarios
+7832,Trabalhadores na fabricacao de materiais abrasivos
+7841,Trabalhadores da fabricacao e recondicionamento de pneumaticos
+7842,Trabalhadores de vulcanizacao
+7911,Operadores de instalacoes de producao de energia eletrica
+8110,Supervisores de producao em industrias de processos continuos
+8111,Operadores de maquinas a vapor e caldeiras
+8113,Operadores de instalacoes de captacao e tratamento de agua
+8114,Operadores de instalacoes de tratamento de efluentes
+8116,Operadores de instalacoes de extracao de petroleo e gas
+8117,Operadores de instalacoes de geracao e distribuicao de energia eletrica
+8118,Operadores de instalacoes de producao de cerveja refrigerantes e afins
+8121,Operadores de instalacoes de processamento quimico
+8131,Operadores de instalacoes de producao de metais e ligas
+8181,Operadores de instalacoes de processamento de produtos agropecuarios
+8202,Trabalhadores de linhas de montagem de veiculos
+8211,Condutores de veiculos sobre rodas (transporte particular)
+8212,Condutores de veiculos sobre rodas (transporte coletivo)
+8213,Condutores de veiculos sobre trilhos e cabos aereos
+8214,Condutores de animais e de veiculos de tracao animal e pedal
+8221,Operadores de equipamentos de movimentacao de cargas
+8231,Operadores de maquinas de terraplenagem e fundacoes
+8232,Operadores de maquinas de acabamento
+8233,Operadores de maquinas de construcao civil e mineracao
+8281,Operadores de instalacoes fixas de telecomunicacoes
+8311,Maquinistas de embarcacoes
+8321,Condutores de veiculos e operadores de equipamentos de elevacao
+8332,Trabalhadores de manobras de transportes sobre trilhos
+8401,Supervisores da industria grafica
+8411,Operadores de maquinas de impressao
+8412,Operadores de maquinas de acabamento grafico
+8413,Operadores de maquinas de composicao grafica
+8414,Laboratoristas e operadores de acabamento em fotografia
+8415,Trabalhadores de pre-impressao grafica
+8417,Trabalhadores tipografos
+8418,Encadernadores e recuperadores de livros
+8481,Trabalhadores em industrias de joias e bijuterias
+8482,Trabalhadores de fabricacao de instrumentos musicais
+8483,Trabalhadores de fabricacao de produtos de borracha e plastico
+8484,Trabalhadores de fabricacao de calcados e artefatos de couro
+8485,Trabalhadores de montagem de aparelhos eletricos e eletronicos
+8601,Supervisores da producao de utilidades
+8611,Operadores de producao de utilidades (energia eletrica gas e tratamento de agua)
+8612,Operadores de producao de utilidades (energia eletrica turbinas)
+8621,Operadores de equipamentos de captacao refinacao e destilacao
+8622,Operadores de equipamentos de producao e aproveitamento de biogas e energia
+8623,Operadores de equipamentos de filtragem e separacao
+8624,Operadores de equipamentos de destilacao
+8625,Operadores de equipamentos de evaporacao
+9101,Mecanicos de manutencao de bombas valvulas compressores e equipamentos
+9102,Mecanicos de manutencao de aparelhos de climatizacao e refrigeracao
+9111,Mecanicos de manutencao de maquinas de costura e afins
+9112,Mecanicos de manutencao de aparelhos esportivos e de ginastica
+9113,Mecanicos de manutencao de bicicletas e veiculos similares
+9131,Eletricistas de manutencao eletroeletronica
+9141,Reparadores de aparelhos eletrodomesticos
+9143,Reparadores de equipamentos fotograficos e cinematograficos
+9144,Reparadores de instrumentos musicais
+9151,Lubrificadores
+9152,Trabalhadores de manutencao de vias permanentes
+9191,Trabalhadores de servicos de manutencao e conservacao de areas publicas
+9192,Trabalhadores de servicos de manutencao de edificacoes
+9193,Trabalhadores de manutencao de instalacoes
+9501,Montadores e reparadores de equipamentos de telecomunicacoes
+9502,Instaladores e reparadores de equipamentos de transmissao de dados e voz
+9503,Instaladores de sistemas eletroeletronicos de seguranca
+9511,Eletricistas de instalacoes (predios e construcoes)
+9513,Instaladores e reparadores de linhas e cabos eletricos e de telecomunicacoes
+9531,Reparadores de aparelhos eletroeletronicos
+9541,Trabalhadores de soldagem e corte de metais
+9542,Trabalhadores de caldeiraria e serralheria
+9911,Embaladores e alimentadores de producao
+9913,Etiquetadores e expedidores
+9914,Trabalhadores de carga e descarga de mercadorias
+9921,Trabalhadores de servicos gerais de manutencao
+9922,Trabalhadores de limpeza e conservacao de areas publicas
+9989,Trabalhadores de funcoes transversais
+9999,Nao determinado

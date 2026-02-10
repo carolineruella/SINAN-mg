@@ -1,0 +1,92 @@
+COD_DIVISAO,DESCRICAO_DIVISAO,COD_SECAO
+01,Agricultura pecuaria e servicos relacionados,A
+02,Producao florestal,A
+03,Pesca e aquicultura,A
+05,Extracao de carvao mineral,B
+06,Extracao de petroleo e gas natural,B
+07,Extracao de minerais metalicos,B
+08,Extracao de minerais nao-metalicos,B
+09,Atividades de apoio a extracao de minerais,B
+10,Fabricacao de produtos alimenticios,C
+11,Fabricacao de bebidas,C
+12,Fabricacao de produtos do fumo,C
+13,Fabricacao de produtos texteis,C
+14,Confeccao de artigos do vestuario e acessorios,C
+15,Preparacao de couros e fabricacao de artefatos de couro e calcados,C
+16,Fabricacao de produtos de madeira,C
+17,Fabricacao de celulose papel e produtos de papel,C
+18,Impressao e reproducao de gravacoes,C
+19,Fabricacao de coque derivados do petroleo e biocombustiveis,C
+20,Fabricacao de produtos quimicos,C
+21,Fabricacao de produtos farmoquimicos e farmaceuticos,C
+22,Fabricacao de produtos de borracha e de material plastico,C
+23,Fabricacao de produtos de minerais nao-metalicos,C
+24,Metalurgia,C
+25,Fabricacao de produtos de metal exceto maquinas e equipamentos,C
+26,Fabricacao de equipamentos de informatica produtos eletronicos e opticos,C
+27,Fabricacao de maquinas aparelhos e materiais eletricos,C
+28,Fabricacao de maquinas e equipamentos,C
+29,Fabricacao de veiculos automotores reboques e carrocerias,C
+30,Fabricacao de outros equipamentos de transporte,C
+31,Fabricacao de moveis,C
+32,Fabricacao de produtos diversos,C
+33,Manutencao reparacao e instalacao de maquinas e equipamentos,C
+34,Producao e distribuicao de eletricidade (legado),D
+35,Eletricidade gas e outras utilidades,D
+36,Captacao tratamento e distribuicao de agua,E
+37,Esgoto e atividades relacionadas,E
+38,Coleta tratamento e disposicao de residuos e recuperacao de materiais,E
+39,Descontaminacao e outros servicos de gestao de residuos,E
+40,Obras de infraestrutura (legado),F
+41,Construcao de edificios,F
+42,Obras de infraestrutura,F
+43,Servicos especializados para construcao,F
+45,Comercio e reparacao de veiculos automotores e motocicletas,G
+46,Comercio por atacado exceto veiculos automotores e motocicletas,G
+47,Comercio varejista,G
+49,Transporte terrestre,H
+50,Transporte aquaviario,H
+51,Transporte aereo,H
+52,Armazenamento e atividades auxiliares dos transportes,H
+53,Correio e outras atividades de entrega,H
+55,Alojamento,I
+56,Alimentacao,I
+58,Edicao e edicao integrada a impressao,J
+59,Atividades cinematograficas producao de videos e programas de televisao,J
+60,Atividades de radio e de televisao,J
+61,Telecomunicacoes,J
+62,Atividades dos servicos de tecnologia da informacao,J
+63,Atividades de prestacao de servicos de informacao,J
+64,Atividades de servicos financeiros,K
+65,Seguros resseguros previdencia complementar e planos de saude,K
+66,Atividades auxiliares dos servicos financeiros e seguros,K
+67,Atividades imobiliarias (legado),L
+68,Atividades imobiliarias,L
+69,Atividades juridicas de contabilidade e de auditoria,M
+70,Atividades de sedes de empresas e de consultoria em gestao empresarial,M
+71,Servicos de arquitetura e engenharia testes e analises tecnicas,M
+72,Pesquisa e desenvolvimento cientifico,M
+73,Publicidade e pesquisa de mercado,M
+74,Outras atividades profissionais cientificas e tecnicas,M
+75,Atividades veterinarias,M
+77,Alugueis nao-imobiliarios e gestao de ativos intangiveis,N
+78,Selecao agenciamento e locacao de mao-de-obra,N
+79,Agencias de viagens operadores turisticos e servicos de reservas,N
+80,Atividades de vigilancia seguranca e investigacao,N
+81,Servicos para edificios e atividades paisagisticas,N
+82,Servicos de escritorio apoio administrativo e outros servicos as empresas,N
+84,Administracao publica defesa e seguridade social,O
+85,Educacao,P
+86,Atividades de atencao a saude humana,Q
+87,Atividades de atencao a saude integradas com assistencia social,Q
+88,Servicos de assistencia social sem alojamento,Q
+89,Atividades de organizacoes associativas (legado),R
+90,Atividades artisticas criativas e de espetaculos,R
+91,Atividades ligadas ao patrimonio cultural e ambiental,R
+92,Atividades de exploracao de jogos de azar e apostas,R
+93,Atividades esportivas e de recreacao e lazer,R
+94,Atividades de organizacoes associativas,S
+95,Reparacao e manutencao de equipamentos de informatica e objetos pessoais,S
+96,Outras atividades de servicos pessoais,S
+97,Servicos domesticos,T
+99,Organismos internacionais e outras instituicoes extraterritoriais,U
