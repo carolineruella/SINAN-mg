@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Data - large raw files (keep filtered + lookup tables)
+data/sinan_acidente_trabalho_mg_2025.csv
+sinan_acidente_trabalho_mg_2025.csv
+
+# Lock files
+data/.~lock.*
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
